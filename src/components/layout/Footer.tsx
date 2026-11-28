@@ -7,21 +7,21 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 py-10">
 
         {/* Top: brand (centered) + 3 link columns (right-grouped) */}
-        <div className="flex flex-col md:flex-row items-stretch gap-12 mb-6">
+        <div className="flex flex-col xl:flex-row items-stretch gap-12 mb-6">
 
           {/* Brand */}
           <div className="flex items-center gap-3 shrink-0">
             <Link to="/" aria-label="Honest Echo home">
               <img src="/he-logo-mark.png" alt="Honest Echo" className="h-10 w-auto" />
             </Link>
-            <div className="flex items-stretch gap-5">
+            <div className="flex flex-col min-[360px]:flex-row items-stretch gap-3 sm:gap-5">
               <Link to="/" className="flex flex-col leading-none justify-between gap-1">
                 <span className="font-headline font-black text-xl tracking-tighter leading-none">
                   <span className="text-white">Honest </span><span className="text-[#00c3ff]">Echo</span>
                 </span>
                 <span className="font-body text-xs text-[#8b9bb4] tracking-widest uppercase whitespace-nowrap">Know Before You Bid</span>
               </Link>
-              <div className="border-l border-[#1e2d4a] self-stretch"></div>
+              <div className="hidden min-[360px]:block border-l border-[#1e2d4a] self-stretch"></div>
               <div className="flex flex-col justify-end gap-0.5 leading-none">
                 <p className="text-xs text-[#8b9bb4]">Fairfax, VA</p>
                 <a href="mailto:info@honestecho.com" className="text-xs text-[#8b9bb4] hover:text-[#00c3ff] transition-colors whitespace-nowrap">
@@ -49,7 +49,7 @@ export default function Footer() {
                   { label: 'FAQ', to: '/faq/' },
                 ].map(({ label, to }) => (
                   <li key={to}>
-                    <Link to={to} className="inline-block py-1 -my-1 text-sm text-[#8b9bb4] hover:text-white transition-colors whitespace-nowrap">
+                    <Link to={to} className="inline-block py-1 -my-1 text-sm text-[#8b9bb4] hover:text-white transition-colors sm:whitespace-nowrap">
                       {label}
                     </Link>
                   </li>
@@ -67,7 +67,7 @@ export default function Footer() {
                   { label: 'GovCon Consultants', to: '/for-govcon-consultants/' },
                 ].map(({ label, to }) => (
                   <li key={to}>
-                    <Link to={to} className="inline-block py-1 -my-1 text-sm text-[#8b9bb4] hover:text-white transition-colors whitespace-nowrap">
+                    <Link to={to} className="inline-block py-1 -my-1 text-sm text-[#8b9bb4] hover:text-white transition-colors sm:whitespace-nowrap">
                       {label}
                     </Link>
                   </li>
@@ -86,7 +86,7 @@ export default function Footer() {
                   { label: 'Privacy Policy', to: '/privacy/' },
                 ].map(({ label, to }) => (
                   <li key={to}>
-                    <Link to={to} className="inline-block py-1 -my-1 text-sm text-[#8b9bb4] hover:text-white transition-colors whitespace-nowrap">
+                    <Link to={to} className="inline-block py-1 -my-1 text-sm text-[#8b9bb4] hover:text-white transition-colors sm:whitespace-nowrap">
                       {label}
                     </Link>
                   </li>
@@ -104,7 +104,7 @@ export default function Footer() {
                   { label: 'SAM.gov Analysis', to: '/sam-gov-opportunity-analysis/' },
                 ].map(({ label, to }) => (
                   <li key={to}>
-                    <Link to={to} className="inline-block py-1 -my-1 text-sm text-[#8b9bb4] hover:text-white transition-colors whitespace-nowrap">
+                    <Link to={to} className="inline-block py-1 -my-1 text-sm text-[#8b9bb4] hover:text-white transition-colors sm:whitespace-nowrap">
                       {label}
                     </Link>
                   </li>
@@ -123,7 +123,7 @@ export default function Footer() {
                   ...RESOURCES.map(r => ({ label: r.navLabel, to: r.path })),
                 ].map(({ label, to }) => (
                   <li key={to}>
-                    <Link to={to} className="inline-block py-1 -my-1 text-sm text-[#8b9bb4] hover:text-white transition-colors whitespace-nowrap">
+                    <Link to={to} className="inline-block py-1 -my-1 text-sm text-[#8b9bb4] hover:text-white transition-colors sm:whitespace-nowrap">
                       {label}
                     </Link>
                   </li>

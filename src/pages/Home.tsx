@@ -11,7 +11,7 @@ import { track } from '../lib/analytics';
 const focusRing = 'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00c3ff] focus-visible:ring-offset-2 focus-visible:ring-offset-[#030B17]';
 
 // Both primary CTAs go to opportunity discovery; notice analysis stays the secondary path.
-const DISCOVERY_TO = '/signup/?promo=fall2026';
+const DISCOVERY_TO = '/signup/';
 // For a visitor not ready for an account: name the company, leave an email, get three matches.
 const SEND_MATCHES_TO = '/tools/find-my-matches/?send=1';
 const ANALYZER_TO = '/tools/sam-gov-notice-analyzer/';

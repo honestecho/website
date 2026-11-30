@@ -490,7 +490,7 @@ export default function AnalyzerOpportunityCard({ opportunity, score, summary, c
         </a>
         {!isPreview && (
           <Link
-            to="/signup/?promo=fall2026"
+            to="/signup/"
             onClick={() => onTrack?.('analyzer_card_signup_clicked')}
             className="flex items-center justify-center gap-1.5 px-5 py-2 rounded-lg font-headline font-bold text-sm bg-[#00c3ff] text-[#030B17] hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00c3ff]"
           >

@@ -24,7 +24,7 @@ const NAICS = '236220';
 const TOP_N = 5;
 const PAGE_PATH = '/government-contracts-for-bid/construction/';
 // Same destination as the home page's discovery CTA (Fall offer auto-applies).
-const SIGNUP_TO = '/signup/?promo=fall2026';
+const SIGNUP_TO = '/signup/';
 
 type SetAsideKey = 'sb' | 'sdvosb' | 'wosb' | '8a' | 'hubzone' | 'vosb' | 'isbee';
 type NoticeType = 'Solicitation' | 'Presolicitation' | 'Sources Sought';

@@ -103,7 +103,7 @@ export default function VsGovTribe() {
                 <ArrowRight className="w-4 h-4" />
               </Link>
               <Link
-                to="/signup/?promo=fall2026"
+                to="/signup/"
                 className="inline-flex items-center gap-2 px-8 py-4 bg-[#0b1120] border border-[#1e2d4a] text-white font-bold rounded-lg hover:bg-[#152033] hover:border-[#00c3ff]/40 transition-all duration-300 font-headline focus-visible:ring-2 focus-visible:ring-[#00c3ff] focus-visible:outline-none"
               >
                 Start Free
@@ -238,7 +238,7 @@ export default function VsGovTribe() {
       <section className="py-8 pb-24 px-6">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-center gap-4">
           <Link
-            to="/signup/?promo=fall2026"
+            to="/signup/"
             className="inline-flex items-center gap-2 px-8 py-4 bg-[#00c3ff] text-[#030B17] font-bold rounded-lg shadow-[0_0_40px_rgba(0,195,255,0.2)] hover:scale-[1.02] active:scale-[0.98] transition-all font-headline focus-visible:ring-2 focus-visible:ring-[#00c3ff] focus-visible:outline-none"
           >
             Start Free

@@ -7,7 +7,7 @@ import { track } from '../lib/analytics';
 import './HowPursuitWorks.css';
 
 // Same destination as the home hero's "Find My Opportunities — Free".
-const DISCOVERY_TO = '/signup/?promo=fall2026';
+const DISCOVERY_TO = '/signup/';
 
 // Every label, question and outcome below is the product's own wording, so the page
 // cannot drift into describing a Pursuit that does not exist. Sources, in HE-Pursuit

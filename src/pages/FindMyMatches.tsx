@@ -84,7 +84,7 @@ const UEI_RE = /^(?=.*\d)[A-Z0-9]{12}$/i;
 const MAX_UPLOAD_BYTES = 10 * 1024 * 1024;
 const EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
 
-const SIGNUP_PATH = '/signup/?promo=FALL2026&from=find-matches';
+const SIGNUP_PATH = '/signup/?from=find-matches';
 
 // Staged progress. The stages are the real order of work on the server; the
 // timings are typical, so the last stage holds until the answer arrives.

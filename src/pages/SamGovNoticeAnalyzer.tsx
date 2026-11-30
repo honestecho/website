@@ -442,7 +442,7 @@ export default function SamGovNoticeAnalyzer() {
                   <p className="text-sm font-semibold text-white font-body">{error}</p>
                   {rateLimited && (
                     <Link
-                      to="/signup/?promo=fall2026"
+                      to="/signup/"
                       className="inline-flex items-center gap-1.5 mt-2.5 px-4 py-1.5 border border-[#00c3ff]/60 text-[#00c3ff] text-sm font-bold rounded-lg hover:bg-[#00c3ff]/10 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00c3ff]"
                     >
                       Start free <ArrowRight className="w-4 h-4" />
@@ -693,7 +693,7 @@ export default function SamGovNoticeAnalyzer() {
             Create a free profile to score notices against your capabilities, NAICS codes, certifications, and past performance.
           </p>
           <Link
-            to="/signup/?promo=fall2026"
+            to="/signup/"
             className="inline-flex items-center gap-2 px-6 py-3 bg-transparent border border-[#00c3ff]/70 text-[#00c3ff] font-bold rounded-lg hover:bg-[#00c3ff]/10 transition-colors"
           >
             Create a free profile

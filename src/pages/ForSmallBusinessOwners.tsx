@@ -101,7 +101,7 @@ export default function ForSmallBusinessOwners() {
               <ArrowRight className="w-4 h-4" />
             </Link>
             <Link
-              to="/signup/?promo=fall2026"
+              to="/signup/"
               className="text-sm text-[#00c3ff] font-semibold font-body hover:underline underline-offset-4"
             >
               Or start free with an account →

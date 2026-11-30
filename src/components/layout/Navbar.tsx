@@ -8,7 +8,7 @@ const focusRing = 'focus-visible:outline-none focus-visible:ring-2 focus-visible
 // "Start free" follows the same entry logic as the home hero's discovery CTA:
 // the existing account-creation flow. After auth, pursuit.honestecho.com routes
 // a new account to profile setup and an existing profile to its matches.
-const START_FREE_TO = '/signup/?promo=fall2026';
+const START_FREE_TO = '/signup/';
 const SIGN_IN_HREF = 'https://pursuit.honestecho.com';
 
 export default function Navbar() {

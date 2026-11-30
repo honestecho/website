@@ -88,7 +88,7 @@ const plans = [
       'No deep eligibility or document analysis',
     ],
     cta: 'Start Free',
-    ctaTo: '/signup/?plan=free&promo=fall2026',
+    ctaTo: '/signup/?plan=free',
   },
   {
     name: 'Starter',
@@ -111,7 +111,7 @@ const plans = [
       'Up to 25 pursuits per month',
     ],
     cta: 'Select Starter',
-    ctaTo: '/signup/?plan=starter&promo=fall2026',
+    ctaTo: '/signup/?plan=starter',
   },
   {
     name: 'Pro',
@@ -127,7 +127,7 @@ const plans = [
       'Faster email support',
     ],
     cta: 'Select Pro',
-    ctaTo: '/signup/?plan=pro&promo=fall2026',
+    ctaTo: '/signup/?plan=pro',
   },
 ];
 
@@ -210,7 +210,7 @@ export default function Pricing() {
             <p className="text-[#00c3ff] font-body text-xl md:text-2xl font-bold tracking-tight">
               Starter is $99/month and Pro is $199/month. Compare that with the labor cost of one proposal your team decides not to write.
             </p>
-            <Link to="/signup/?plan=free&promo=fall2026" className="inline-flex items-center justify-center gap-2 mt-8 px-8 py-4 bg-[#00c3ff] text-[#030B17] font-bold rounded-lg shadow-[0_0_40px_rgba(0,195,255,0.2)] hover:scale-[1.02] active:scale-[0.98] transition-all font-headline">
+            <Link to="/signup/?plan=free" className="inline-flex items-center justify-center gap-2 mt-8 px-8 py-4 bg-[#00c3ff] text-[#030B17] font-bold rounded-lg shadow-[0_0_40px_rgba(0,195,255,0.2)] hover:scale-[1.02] active:scale-[0.98] transition-all font-headline">
               Start free
               <ArrowRight className="w-4 h-4" />
             </Link>
@@ -518,7 +518,7 @@ export default function Pricing() {
             No credit card required. Real opportunities from day one.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link to="/signup/?promo=fall2026" className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-[#00c3ff] text-[#030B17] font-bold rounded-lg shadow-[0_0_40px_rgba(0,195,255,0.2)] hover:scale-[1.02] active:scale-[0.98] transition-all font-headline">
+            <Link to="/signup/" className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-[#00c3ff] text-[#030B17] font-bold rounded-lg shadow-[0_0_40px_rgba(0,195,255,0.2)] hover:scale-[1.02] active:scale-[0.98] transition-all font-headline">
               Start Free
               <ArrowRight className="w-4 h-4" />
             </Link>

@@ -1,6 +1,6 @@
 {
-  "verifiedOn": "2026-11-23",
-  "nextCheck": "2026-11-30",
+  "verifiedOn": "2026-11-30",
+  "nextCheck": "2026-12-07",
   "layers": {
     "modelText": {
       "parts": 51,
@@ -41,17 +41,13 @@
   },
   "thisWeek": [
     {
-      "date": "2026-11-17",
-      "title": "FAR Council posts updated model text for Parts 9, 42 and 52",
-      "whatChanged": "The FAR Part Deviation Guide now shows an update dated November 17, 2026 for the model deviation text of Part 9 (Contractor Qualifications), Part 42 (Contract Administration and Audit Services) and Part 52 (Solicitation Provisions and Contract Clauses). The guide does not say what changed. No new FAR proposed rule, final rule or correction appeared in the Federal Register, and DoD's DFARS deviation list is unchanged (last updated October 22, 2026).",
-      "meaning": "Our reading: this is model deviation text, not a rule. It applies at an agency only after that agency issues or updates its own class deviation. If you bid or hold federal contracts, watch for agency deviation notices on Parts 9 and 42, and check the clause list in each new solicitation.",
-      "parts": [
-        9,
-        42,
-        52
-      ],
-      "appliesTo": "Agencies that adopt the updated model text",
-      "sourceUrl": "https://www.acquisition.gov/far-overhaul/far-part-deviation-guide"
+      "date": "2026-11-30",
+      "title": "No new government actions this week",
+      "whatChanged": "We checked the FAR Part Deviation Guide (model text dates and agency deviation lists for every part), the FAR overhaul FAQs, Policy and Guidance, \"You Said, We Did\" and FAR Companion pages, the Federal Register, DoD's DFARS overhaul class deviation list, and OMB and SBA Advocacy releases. None shows a new action since November 23, 2026. No new FAR proposed rule, final rule or correction was published, no agency deviations were added, and DoD's list is unchanged (last updated October 22, 2026).",
+      "meaning": "Our reading: the prior status stands. All eight published FAR overhaul proposed rules are closed for comment, no final rule has been published, and the Part 19 (Small Business) proposed rule has no date announced. Keep following each agency's class deviations and the clause list in each new solicitation.",
+      "parts": [],
+      "appliesTo": "All agencies",
+      "sourceUrl": "https://www.acquisition.gov/far-overhaul"
     }
   ],
   "impacts": [
@@ -3781,6 +3777,15 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-11-30",
+      "entries": [
+        {
+          "text": "Weekly check: no changes. No new Federal Register documents, model text updates, agency deviations or DFARS list changes since November 23, 2026. thisWeek now shows no new government actions; the November 17 model text update entry is removed.",
+          "sourceUrl": "https://www.acquisition.gov/far-overhaul"
+        }
+      ]
+    },
     {
       "date": "2026-11-23",
       "entries": [

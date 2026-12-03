@@ -11,7 +11,7 @@ import {
   FAR, FEATURED_AGENCIES, FOCUS_LABELS, LIVE_PARTS, agencyByShort, dodDeviationFor, evidenceCount, fmtDate, matchAll,
   partApplicability, partByNumber, type Focus, type Listing, type Part,
 } from '../lib/farApplicability';
-import { hasPartPage, partPagePath } from '../lib/farParts';
+import { PART_PAGES, hasPartPage, partPagePath } from '../lib/farParts';
 
 // Content comes from src/content/far-overhaul.json, rewritten by the weekly tracker
 // job and gated by scripts/check-far-data.mjs. This file holds layout only: change a
@@ -64,6 +64,34 @@ function SectionHead({ id, kicker, title, sub }: { id: string; kicker: string; t
       <span className={`${pill} bg-[#00c3ff]/10 border border-[#00c3ff]/20 text-[#00c3ff] mb-4`}>{kicker}</span>
       <h2 className="font-headline font-black text-white text-3xl md:text-4xl tracking-tight">{title}</h2>
       {sub && <p className="text-[#a0b2c8] font-body mt-3 max-w-3xl leading-relaxed">{sub}</p>}
+    </div>
+  );
+}
+
+// The part-by-part side-by-side pages, newest comparison first. Read from
+// src/content/far-parts/*.json, so a new part file appears here with no change.
+const DEEP_DIVES = Object.values(PART_PAGES).sort((a, b) => b.comparedOn.localeCompare(a.comparedOn) || a.part - b.part);
+
+function DeepDives() {
+  return (
+    <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+      {DEEP_DIVES.map(d => (
+        <Link
+          key={d.part}
+          to={partPagePath(d.part)}
+          onClick={() => track('far_tracker_deep_dive_clicked', { part: d.part })}
+          className={`${card} group p-6 flex flex-col gap-3 hover:border-[#00c3ff]/40 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00c3ff]`}
+        >
+          <h3 className="font-headline font-bold text-white text-xl tracking-tight">Part {d.part}: {d.title}</h3>
+          <p className="text-[#c9d5e3] font-body leading-relaxed">{d.headline}</p>
+          <p className="text-sm text-[#8b9bb4] font-body">
+            {d.changes.length} {d.changes.length === 1 ? 'change' : 'changes'}, the current rule beside the rewrite. Compared {fmtDate(d.comparedOn)}.
+          </p>
+          <span className="mt-auto inline-flex items-center gap-2 text-sm font-semibold text-[#00c3ff] font-body">
+            Read the Part {d.part} side-by-side <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
+          </span>
+        </Link>
+      ))}
     </div>
   );
 }
@@ -641,6 +669,15 @@ export default function FarOverhaulTracker() {
           </div>
         </div>
       </section>
+
+      {DEEP_DIVES.length > 0 && (
+        <section className="pb-16 px-6">
+          <div className="max-w-7xl mx-auto">
+            <SectionHead id="side-by-side" kicker="Part by part" title="Read a FAR part side by side" sub="The current text beside the rewrite, what each change means for a contractor, and the sources behind it." />
+            <DeepDives />
+          </div>
+        </section>
+      )}
 
       <section className="pb-16 px-6"><div className="max-w-7xl mx-auto"><StatusTracks /></div></section>
 

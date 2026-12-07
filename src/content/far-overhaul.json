@@ -1,6 +1,6 @@
 {
-  "verifiedOn": "2026-12-06",
-  "nextCheck": "2026-12-07",
+  "verifiedOn": "2026-12-07",
+  "nextCheck": "2026-12-14",
   "layers": {
     "modelText": {
       "parts": 51,
@@ -41,9 +41,9 @@
   },
   "thisWeek": [
     {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "title": "No new government actions this week",
-      "whatChanged": "We checked the FAR Part Deviation Guide (model text dates and agency deviation lists for every part), the FAR overhaul main page, FAQs, Policy and Guidance and \"You Said, We Did\" pages, the Federal Register, DoD's DFARS overhaul class deviation list, and OMB and SBA Advocacy releases. None shows a new action since November 30, 2026. No new FAR proposed rule, final rule or correction was published, no agency deviations were added, and DoD's list is unchanged (last updated October 22, 2026).",
+      "whatChanged": "We checked the FAR Part Deviation Guide (model text dates and agency deviation lists for every part), the FAR overhaul main page, FAQs, Policy and Guidance and \"You Said, We Did\" pages, the FAR Companion (still Version 3), the Federal Register, DoD's DFARS overhaul class deviation list, and OMB and SBA Advocacy releases. None shows a new action since November 30, 2026. No new FAR proposed rule, final rule or correction was published, no agency deviations were added, and DoD's list is unchanged (last updated October 22, 2026).",
       "meaning": "Our reading: the prior status stands. All eight published FAR overhaul proposed rules are closed for comment, no final rule has been published, and the Part 19 (Small Business) proposed rule has no date announced. Keep following each agency's class deviations and the clause list in each new solicitation.",
       "parts": [],
       "appliesTo": "All agencies",
@@ -3777,6 +3777,15 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-07",
+      "entries": [
+        {
+          "text": "Weekly check: no changes. No new Federal Register documents, model text updates, agency deviations or DFARS list changes since November 30, 2026.",
+          "sourceUrl": "https://www.acquisition.gov/far-overhaul"
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "entries": [

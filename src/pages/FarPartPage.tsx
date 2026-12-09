@@ -252,6 +252,8 @@ function PartBody({ dd }: { dd: PartDeepDive }) {
             </ol>
           </div>
           <AgencyCheck dd={dd} />
+          {/* D-73 (2026-12-09): the email list is this page's one offer, so it sits under the short version. */}
+          <FarListSignup id="signup" placement={`part-${dd.part}-top`} watch={{ agencies: [], parts: [dd.part] }} />
         </div>
       </section>
 
@@ -377,19 +379,11 @@ function PartBody({ dd }: { dd: PartDeepDive }) {
       <section className="py-8 pb-24 px-6">
         <div className="max-w-7xl mx-auto space-y-6">
           <FarListSignup placement={`part-${dd.part}`} watch={{ agencies: [], parts: [dd.part] }} />
-          <div className={`${card} p-8 md:p-10 flex flex-col md:flex-row md:items-center justify-between gap-6`}>
-            <div>
-              <h2 className="font-headline font-black text-white text-2xl md:text-3xl tracking-tight">Will Part {dd.part}'s rewrite change your next bid?</h2>
-              <p className="text-[#a0b2c8] font-body mt-2">Check the notice before you commit. Paste a SAM.gov notice and get a fit score and a bid/no-bid read in minutes.</p>
-            </div>
-            <div className="flex flex-col sm:flex-row gap-3 shrink-0">
-              <Link to="/tools/sam-gov-notice-analyzer/" className="inline-flex items-center justify-center gap-2 px-7 py-4 bg-[#00c3ff] text-[#030B17] font-bold rounded-lg shadow-[0_0_40px_rgba(0,195,255,0.2)] hover:scale-[1.02] active:scale-[0.98] transition-all font-headline">
-                Analyze a notice, free <ArrowRight className="w-4 h-4" />
-              </Link>
-              <Link to="/far-overhaul/" className="inline-flex items-center justify-center gap-2 px-7 py-4 bg-[#0b1120] border border-[#1e2d4a] text-white font-bold rounded-lg hover:bg-[#152033] hover:border-[#00c3ff]/40 transition-all font-headline">
-                Back to the tracker
-              </Link>
-            </div>
+          {/* D-73: the Pursuit notice-analyzer offer is paused here until the scoring pipeline is healthy. */}
+          <div className="flex justify-center">
+            <Link to="/far-overhaul/" className="inline-flex items-center justify-center gap-2 px-7 py-4 bg-[#0b1120] border border-[#1e2d4a] text-white font-bold rounded-lg hover:bg-[#152033] hover:border-[#00c3ff]/40 transition-all font-headline">
+              Back to the tracker
+            </Link>
           </div>
         </div>
       </section>

@@ -1,7 +1,12 @@
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { RESOURCES } from '../../content/resources';
 
+// D-73 (2026-12-09): FAR part pages offer only the email list, so the analyzer link is hidden there.
+const ANALYZER_TO = '/tools/sam-gov-notice-analyzer/';
+
 export default function Footer() {
+  const { pathname } = useLocation();
+  const onFarPart = /^\/far-overhaul\/part-\d+\/?$/.test(pathname);
   return (
     <footer className="relative z-10 border-t border-[#1e2d4a] bg-[#030B17] mt-auto">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 py-10">
@@ -40,7 +45,7 @@ export default function Footer() {
               <ul className="space-y-2">
                 {[
                   { label: 'How Pursuit Works', to: '/how-pursuit-works/' },
-                  { label: 'Free Analyzer', to: '/tools/sam-gov-notice-analyzer/' },
+                  ...(onFarPart ? [] : [{ label: 'Free Analyzer', to: ANALYZER_TO }]),
                   { label: 'Pursuit Readout', to: '/tools/pursuit-readout/' },
                   { label: 'Construction Contracts', to: '/government-contracts-for-bid/construction/' },
                   { label: 'OT & CSO Notices', to: '/government-contracts-for-bid/other-transactions/' },

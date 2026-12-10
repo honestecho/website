@@ -1,5 +1,5 @@
 {
-  "verifiedOn": "2026-12-07",
+  "verifiedOn": "2026-12-10",
   "nextCheck": "2026-12-14",
   "layers": {
     "modelText": {
@@ -41,13 +41,15 @@
   },
   "thisWeek": [
     {
-      "date": "2026-12-07",
-      "title": "No new government actions this week",
-      "whatChanged": "We checked the FAR Part Deviation Guide (model text dates and agency deviation lists for every part), the FAR overhaul main page, FAQs, Policy and Guidance and \"You Said, We Did\" pages, the FAR Companion (still Version 3), the Federal Register, DoD's DFARS overhaul class deviation list, and OMB and SBA Advocacy releases. None shows a new action since November 30, 2026. No new FAR proposed rule, final rule or correction was published, no agency deviations were added, and DoD's list is unchanged (last updated October 22, 2026).",
-      "meaning": "Our reading: the prior status stands. All eight published FAR overhaul proposed rules are closed for comment, no final rule has been published, and the Part 19 (Small Business) proposed rule has no date announced. Keep following each agency's class deviations and the clause list in each new solicitation.",
-      "parts": [],
-      "appliesTo": "All agencies",
-      "sourceUrl": "https://www.acquisition.gov/far-overhaul"
+      "date": "2026-12-10",
+      "title": "DoD request for information on modernizing DoD profit policy (Docket DARS-2026-0661)",
+      "whatChanged": "DoD's Defense Acquisition Regulations System published a request for information, \"Modernizing Department of Defense Profit Policy,\" in the Federal Register on December 10, 2026 (FR Doc. 2026-25087). DoD is seeking information to help modernize its profit and fee policies. The notice says DoD's structured profit guidelines are now carried out through the RFO DFARS 215.404-970 profit and 215.404-971 weighted guidelines method. It asks how DoD should meet the RFO FAR 15.404-9(d) requirement for a \"structured approach\" using commercial measures such as return on invested capital. It is a request for information, not a proposed rule. Comments due February 8, 2027.",
+      "meaning": "Our reading: nothing changes in your contracts now. DoD is signaling it may rework how its contracting officers set profit and fee on negotiated contracts. If you price DoD work on a cost basis, or supply DoD primes, this is a chance to say how profit should reflect your risk, investment and cash flow. Comments due February 8, 2027.",
+      "parts": [
+        15
+      ],
+      "appliesTo": "DoD",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/10/2026-25087/modernizing-department-of-defense-profit-policy"
     }
   ],
   "impacts": [
@@ -3662,6 +3664,11 @@
       "sourceUrl": "https://www.acquisition.gov/sites/default/files/page_file_uploads/M-25-26-Overhauling-the-Federal-Acquisition-Regulation-002.pdf"
     },
     {
+      "date": "2027-02-08",
+      "what": "Comments due February 8, 2027: DoD request for information on modernizing DoD profit policy (Docket DARS-2026-0661; request for information, not a proposed rule)",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/10/2026-25087/modernizing-department-of-defense-profit-policy"
+    },
+    {
       "date": "2028-10-01",
       "what": "RFO Part 19 model text: for multiple-award solicitations issued after October 1, 2028, contracting officers assign either one NAICS code or a NAICS code per distinct portion (e.g., SIN, CLIN); Alternate II / Alternate I of the related provision/clause authorized after that date",
       "sourceUrl": "https://www.acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-19"
@@ -3777,6 +3784,19 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-10",
+      "entries": [
+        {
+          "text": "DoD published a request for information, \"Modernizing Department of Defense Profit Policy,\" in the Federal Register on December 10, 2026 (Docket DARS-2026-0661); comments due February 8, 2027. Added to this week and upcoming. It is not a proposed rule, so FAR and DFARS rule counts are unchanged.",
+          "sourceUrl": "https://www.federalregister.gov/documents/2026/12/10/2026-25087/modernizing-department-of-defense-profit-policy"
+        },
+        {
+          "text": "No other changes: no new FAR proposed rule, final rule or correction, no model text or agency deviation changes, and DoD's DFARS deviation list is unchanged (last updated October 22, 2026).",
+          "sourceUrl": "https://www.acquisition.gov/far-overhaul/far-part-deviation-guide"
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "entries": [

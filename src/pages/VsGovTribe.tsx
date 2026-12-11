@@ -9,7 +9,7 @@ import HeroPursuitCardZoom from '../components/HeroPursuitCardZoom';
 const faqs = [
   {
     q: 'What is the best GovTribe alternative for bid/no-bid decisions?',
-    a: 'GovTribe is a federal market research tool — contract history, agency spend, competitor and people search. It can now also answer "should we bid this one": GovTribe AI drafts a Bid / No-Bid Assessment as a Word document, with a pursue, no-bid, watch or partner recommendation built from the notice, its files and the company details you add. HE Pursuit is built only for that call. It evaluates a specific SAM.gov notice against your company profile and returns a Go, Conditional Go, or No-Go recommendation with the drivers behind it, and its notice analyzer is free with no account. If you already research in GovTribe, its draft may be enough. If your bottleneck is screening notices quickly, HE Pursuit is the faster first read.',
+    a: 'GovTribe is a federal market research tool — contract history, agency spend, competitor and people search. It can now also answer "should we bid this one": subject to GovTribe AI access and credits, GovTribe AI drafts a Bid / No-Bid Assessment as a Word document, with a pursue, no-bid, watch or partner recommendation built from the notice, its files and the company details you add. HE Pursuit is built only for that call. It evaluates a specific SAM.gov notice against your company profile and returns a Go, Conditional Go, or No-Go recommendation with the drivers behind it, and its notice analyzer is free with no account. If you already research in GovTribe, its draft may be enough. If you want a first read on a notice without an account, start with HE Pursuit\'s free analyzer.',
   },
   {
     q: 'How much does GovTribe cost compared to HE Pursuit?',
@@ -33,7 +33,7 @@ const cards = [
   {
     Icon: CheckCircle,
     title: 'Go / Conditional Go / No-Go output',
-    body: "GovTribe AI drafts a bid/no-bid memo in Word for you to comment on and revise. HE Pursuit ends each evaluation with a clear recommendation — Go, Conditional Go, or No-Go — and the drivers behind it, grounded in structured analysis, not gut feel.",
+    body: "GovTribe AI drafts a bid/no-bid memo in Word for you to comment on and revise. A completed HE Pursuit evaluation ends with a clear recommendation — Go, Conditional Go, or No-Go — and the drivers behind it, grounded in structured analysis, not gut feel.",
   },
   {
     Icon: Target,
@@ -48,12 +48,12 @@ const cards = [
   {
     Icon: Filter,
     title: 'Filter out weak fits before they drain resources',
-    body: "Most small contractors don't have a discovery problem — they have a qualification problem. HE Pursuit is built to solve that: the free analyzer screens a notice before you spend proposal hours on it.",
+    body: "If your problem is qualification rather than discovery, HE Pursuit is built for it: the free analyzer screens a notice before you spend proposal hours on it.",
   },
   {
     Icon: Zap,
-    title: 'Minutes to a decision',
-    body: "HE Pursuit shortens the path from opportunity to decision. Most evaluations complete in minutes, so your team can qualify more opportunities without adding overhead.",
+    title: 'A shorter path to a decision',
+    body: "HE Pursuit takes a notice from opportunity to a recommendation in one structured pass, so your team can qualify more opportunities without adding overhead.",
   },
   {
     Icon: Layers,
@@ -144,7 +144,7 @@ export default function VsGovTribe() {
                   </tr>
                   <tr className="border-b border-[#1e2d4a]">
                     <th scope="row" className="px-6 py-4 font-headline font-bold text-xs tracking-widest uppercase text-[#8b9bb4] align-top sticky left-0 z-10 bg-[#0b1120] border-r border-[#1e2d4a]">What you get</th>
-                    <td className="px-6 py-4 text-[#8b9bb4] leading-relaxed align-top">Market data, plus a GovTribe AI bid/no-bid draft in Word to revise</td>
+                    <td className="px-6 py-4 text-[#8b9bb4] leading-relaxed align-top">Market data, plus a GovTribe AI bid/no-bid draft in Word to revise (subject to GovTribe AI access and credits)</td>
                     <td className="px-6 py-4 text-white leading-relaxed align-top border-l border-[#00c3ff]/25 bg-[#00c3ff]/[0.05]">A Go, Conditional Go, or No-Go recommendation</td>
                   </tr>
                   <tr>

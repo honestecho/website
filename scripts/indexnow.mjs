@@ -9,8 +9,11 @@
  *
  *   node scripts/indexnow.mjs --state <path-to-state.json> [--dry-run]
  *
- * The daily list refresh (~/.claude-os/he-list-refresh.ps1) runs it, so a change shipped
- * by any deploy path is submitted within a day. Exit 0 = submitted or nothing changed.
+ * The daily list refresh (~/.claude-os/he-list-refresh.ps1) runs it, so a change that moves
+ * a page's sitemap lastmod is submitted within a day, whichever deploy path shipped it.
+ * Limits: lastmod is a date, so a second change on an already-submitted date is not
+ * resubmitted, and a page whose lastmod is absent is submitted only once.
+ * Exit 0 = submitted or nothing changed.
  */
 import { readFileSync, writeFileSync, renameSync, existsSync } from 'fs';
 

@@ -9,6 +9,8 @@ Honest Echo LLC is a woman-owned, veteran-owned small business based in Fairfax,
 - [Pricing](https://honestecho.com/pricing/): Free, Starter ($99/mo), Pro ($199/mo), and Team (coming soon). No credit card required to start.
 - [Free SAM.gov Notice Analyzer](https://honestecho.com/tools/sam-gov-notice-analyzer/): Paste any SAM.gov Notice ID or URL for a free initial assessment — no login required.
 - [Pursuit Readout](https://honestecho.com/tools/pursuit-readout/): Request a free readout of the SAM.gov opportunities worth pursuing for your business.
+- [How Pursuit Works](https://honestecho.com/how-pursuit-works/): The five phases HE Pursuit uses to take a SAM.gov notice to a recorded Go or No-Go (Triage, Eligibility, Alignment, Viability and Decision), the question each one answers, and where a pursuit can stop.
+- [Open Government Construction Contracts for Bid](https://honestecho.com/government-contracts-for-bid/construction/): Live small-business set-aside construction notices (NAICS 236220) from SAM.gov, rebuilt daily, with due dates and a free fit check.
 - [Other Transaction Authority, Explained](https://honestecho.com/government-contracts-for-bid/other-transactions/): What other transactions (10 U.S.C. 4022, 2808a) and commercial solutions openings (10 U.S.C. 3458) are, when a consortium is involved, and the week's open OT and CSO notices from SAM.gov, checked by hand.
 - [Find My Matches](https://honestecho.com/tools/find-my-matches/): Enter your company name or UEI (or upload a capability statement) and see the open federal opportunities worth pursuing — three to pursue, one near-miss to skip, and why. Free, no account required.
 
@@ -19,14 +21,18 @@ Honest Echo LLC is a woman-owned, veteran-owned small business based in Fairfax,
 
 ## Comparisons
 - [HE Pursuit vs GovWin](https://honestecho.com/vs-govwin/): A GovWin alternative for small business — discovery tools help you find opportunities; HE Pursuit helps you decide which ones deserve your time.
-- [HE Pursuit vs GovTribe](https://honestecho.com/vs-govtribe/): A GovTribe alternative built for lean GovCon capture teams.
+- [HE Pursuit vs GovTribe](https://honestecho.com/vs-govtribe/): A GovTribe alternative built only for the bid/no-bid call. GovTribe is market research and can draft a bid/no-bid memo through GovTribe AI; HE Pursuit scores a SAM.gov notice against your company profile, and its notice analyzer is free with no account.
 - [SAM.gov Opportunity Analysis](https://honestecho.com/sam-gov-opportunity-analysis/): How HE Pursuit analyzes SAM.gov opportunities against your business profile.
 - [SAM.gov Opportunities Its Search Hides](https://honestecho.com/sam-gov-hidden-opportunities/): NAICS-filtered search skips Sources Sought, Special Notices, and draft RFPs posted with no NAICS code; HE Pursuit indexes every notice and makes it searchable by keyword.
 - [Should You Respond to a Sources Sought Notice?](https://honestecho.com/sources-sought-worth-responding/): When responding to a Sources Sought/RFI is worth the effort — set-aside influence, requirement shaping, and how to decide in minutes.
 - [FAR Overhaul Tracker (FAR 2.0)](https://honestecho.com/far-overhaul/): Weekly-checked status of the Revolutionary FAR Overhaul: model text for each FAR part, which agencies have adopted it by class deviation, proposed and final rules, DFARS deviations, and the 10 biggest impacts for small contractors, each linked to its official source.
 - [FAR Part 19, Rewritten](https://honestecho.com/far-overhaul/part-19/): The current FAR Part 19 small business rules and the FAR overhaul model text side by side, 17 changes with section cites (order set-asides no longer protestable, socioeconomic priority removed, order-level size rerepresentation removed, 8(a) and WOSB changes, subcontracting reporting), what did not change, and each agency's Part 19 adoption date.
+- [FAR Part 15, Rewritten](https://honestecho.com/far-overhaul/part-15/): Contracting by negotiation under the FAR overhaul: the current FAR Part 15 and the model text side by side, the pricing citations that mean something different in each version, the new highest-technically-rated approach, and each agency's Part 15 adoption status.
 - [FAR 2.0 Cheat Sheets](https://honestecho.com/far-overhaul/cheat-sheets/part-19/): Printable one-page sheets built from the weekly tracker data: Part 19 before and after, FAR overhaul adoption by agency, and a bid checklist of the biggest impacts.
 - [SAM.gov Recompete Tracking](https://honestecho.com/sam-gov-recompete-tracking/): Track expiring federal contracts in your NAICS lane and position for recompetes quarters before the RFP posts.
+
+## Guides
+- [GovCon Guides](https://honestecho.com/resources/): Short guides for small government contractors: what SAM.gov search hides, when a Sources Sought is worth answering, and how to see a recompete coming.
 
 ## Company
 - [About](https://honestecho.com/about/): Honest Echo LLC — a woman-owned, veteran-owned small business serving the government contracting community.

@@ -9,7 +9,7 @@ import HeroPursuitCardZoom from '../components/HeroPursuitCardZoom';
 const faqs = [
   {
     q: 'What is the best GovTribe alternative for bid/no-bid decisions?',
-    a: 'GovTribe is a federal market research tool — contract history, agency spend, competitor and people search. It is strong at answering "what is happening in this market." It is not built to answer "should we bid this one." HE Pursuit is: it evaluates a specific SAM.gov notice against your company profile and returns a Go, Conditional Go, or No-Go recommendation with the drivers behind it. If your bottleneck is qualification rather than research, that is the swap.',
+    a: 'GovTribe is a federal market research tool — contract history, agency spend, competitor and people search. It can now also answer "should we bid this one": GovTribe AI drafts a Bid / No-Bid Assessment as a Word document, with a pursue, no-bid, watch or partner recommendation built from the notice, its files and the company details you add. HE Pursuit is built only for that call. It evaluates a specific SAM.gov notice against your company profile and returns a Go, Conditional Go, or No-Go recommendation with the drivers behind it, and its notice analyzer is free with no account. If you already research in GovTribe, its draft may be enough. If your bottleneck is screening notices quickly, HE Pursuit is the faster first read.',
   },
   {
     q: 'How much does GovTribe cost compared to HE Pursuit?',
@@ -21,7 +21,7 @@ const faqs = [
   },
   {
     q: 'Does HE Pursuit replace GovTribe?',
-    a: 'For most small contractors it solves a different problem rather than replacing it. Teams that use both typically research the market in GovTribe and run the go/no-go decision in HE Pursuit. Teams that were only using GovTribe to triage new notices often find HE Pursuit covers that use case directly.',
+    a: 'For most small contractors it solves a different problem rather than replacing it. Teams that use both typically research the market in GovTribe and run the go/no-go decision in HE Pursuit. Teams that only use GovTribe to triage new notices can try that job in HE Pursuit\'s free analyzer first.',
   },
   {
     q: 'Can I try HE Pursuit without signing up?',
@@ -33,27 +33,27 @@ const cards = [
   {
     Icon: CheckCircle,
     title: 'Go / Conditional Go / No-Go output',
-    body: "GovTribe gives you data. HE Pursuit gives you a decision. Each evaluation ends with a clear recommendation — Go, Conditional Go, or No-Go — grounded in structured analysis, not gut feel.",
+    body: "GovTribe AI drafts a bid/no-bid memo in Word for you to comment on and revise. HE Pursuit ends each evaluation with a clear recommendation — Go, Conditional Go, or No-Go — and the drivers behind it, grounded in structured analysis, not gut feel.",
   },
   {
     Icon: Target,
     title: 'Pursuit qualification, not market analytics',
-    body: "GovTribe provides market intelligence — contract history, agency spend, competitor analysis. HE Pursuit answers a different question: should you pursue this specific opportunity? It structures the go/no-go decision your team needs to make right now.",
+    body: "GovTribe is built around market intelligence — contract history, agency spend, competitor analysis — with bid/no-bid drafting added through GovTribe AI. HE Pursuit is built around one question: should you pursue this specific opportunity? It structures the go/no-go decision your team needs to make right now.",
   },
   {
     Icon: BarChart2,
     title: 'Stop browsing. Start deciding.',
-    body: "GovTribe is great for passive market research. HE Pursuit is an active decision workflow. It walks you through fit, eligibility, strategic value, and effort — and produces a structured recommendation your team can act on.",
+    body: "GovTribe is built for market research. HE Pursuit is a decision workflow. It walks you through fit, eligibility, strategic value, and effort — and produces a structured recommendation your team can act on.",
   },
   {
     Icon: Filter,
     title: 'Filter out weak fits before they drain resources',
-    body: "GovTribe shows you the opportunity landscape. HE Pursuit helps you filter it. Most small contractors don't have a discovery problem — they have a qualification problem. HE Pursuit is built to solve that.",
+    body: "Most small contractors don't have a discovery problem — they have a qualification problem. HE Pursuit is built to solve that: the free analyzer screens a notice before you spend proposal hours on it.",
   },
   {
     Icon: Zap,
-    title: 'Minutes to a decision, not hours of research',
-    body: "GovTribe research can take hours to produce a meaningful picture. HE Pursuit shortens the path from opportunity to decision. Most evaluations complete in minutes, so your team can qualify more opportunities without adding overhead.",
+    title: 'Minutes to a decision',
+    body: "HE Pursuit shortens the path from opportunity to decision. Most evaluations complete in minutes, so your team can qualify more opportunities without adding overhead.",
   },
   {
     Icon: Layers,
@@ -67,15 +67,15 @@ export default function VsGovTribe() {
     <>
       <Helmet>
         <title>HE Pursuit vs GovTribe — GovTribe Alternative for GovCon Teams</title>
-        <meta name="description" content="A GovTribe alternative built for bid/no-bid decisions. HE Pursuit helps small contractors qualify SAM.gov opportunities, not just find them." />
+        <meta name="description" content="A GovTribe alternative built only for bid/no-bid decisions. HE Pursuit helps small contractors qualify SAM.gov opportunities, and its notice analyzer is free with no account." />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://honestecho.com/vs-govtribe" />
         <meta property="og:title" content="HE Pursuit vs GovTribe — GovTribe Alternative for GovCon Teams" />
-        <meta property="og:description" content="GovTribe is market analytics. HE Pursuit is bid/no-bid decision workflow. If you need to qualify SAM.gov opportunities fast, HE Pursuit is the right tool." />
+        <meta property="og:description" content="GovTribe is market research with an AI-drafted bid/no-bid memo. HE Pursuit is built only for the bid/no-bid call, and its SAM.gov notice analyzer is free with no account." />
         <meta property="og:image" content="https://honestecho.com/og-image.jpg" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="HE Pursuit vs GovTribe — GovTribe Alternative for GovCon Teams" />
-        <meta name="twitter:description" content="GovTribe is market analytics. HE Pursuit is bid/no-bid decision workflow. If you need to qualify SAM.gov opportunities fast, HE Pursuit is the right tool." />
+        <meta name="twitter:description" content="GovTribe is market research with an AI-drafted bid/no-bid memo. HE Pursuit is built only for the bid/no-bid call, and its SAM.gov notice analyzer is free with no account." />
         <meta name="twitter:image" content="https://honestecho.com/og-image.jpg" />
       </Helmet>
       <SoftwareApplicationSchema />
@@ -92,7 +92,7 @@ export default function VsGovTribe() {
               Beyond market data.<br className="hidden md:block" /> Built for bid decisions.
             </h1>
             <p className="text-[#a0b2c8] text-lg leading-relaxed font-body max-w-3xl">
-              GovTribe is a strong market intelligence tool. But if your team's real bottleneck is deciding which SAM.gov opportunities are worth pursuing — not finding them — HE Pursuit gives you the structured qualification workflow that market data tools don't.
+              GovTribe is a strong market intelligence tool. But if your team's real bottleneck is deciding which SAM.gov opportunities are worth pursuing — not finding them — HE Pursuit is built for that one job, and you can try it on a real notice free, without an account.
             </p>
             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 mt-8">
               <Link
@@ -144,13 +144,13 @@ export default function VsGovTribe() {
                   </tr>
                   <tr className="border-b border-[#1e2d4a]">
                     <th scope="row" className="px-6 py-4 font-headline font-bold text-xs tracking-widest uppercase text-[#8b9bb4] align-top sticky left-0 z-10 bg-[#0b1120] border-r border-[#1e2d4a]">What you get</th>
-                    <td className="px-6 py-4 text-[#8b9bb4] leading-relaxed align-top">Data on the opportunity landscape</td>
+                    <td className="px-6 py-4 text-[#8b9bb4] leading-relaxed align-top">Market data, plus a GovTribe AI bid/no-bid draft in Word to revise</td>
                     <td className="px-6 py-4 text-white leading-relaxed align-top border-l border-[#00c3ff]/25 bg-[#00c3ff]/[0.05]">A Go, Conditional Go, or No-Go recommendation</td>
                   </tr>
                   <tr>
-                    <th scope="row" className="px-6 py-4 font-headline font-bold text-xs tracking-widest uppercase text-[#8b9bb4] align-top sticky left-0 z-10 bg-[#0b1120] border-r border-[#1e2d4a]">Time to a decision</th>
-                    <td className="px-6 py-4 text-[#8b9bb4] leading-relaxed align-top">Hours of research</td>
-                    <td className="px-6 py-4 leading-relaxed align-top border-l border-[#00c3ff]/25 bg-[#00c3ff]/[0.05]"><span className="text-[#00c3ff] font-bold">Minutes</span> per evaluation</td>
+                    <th scope="row" className="px-6 py-4 font-headline font-bold text-xs tracking-widest uppercase text-[#8b9bb4] align-top sticky left-0 z-10 bg-[#0b1120] border-r border-[#1e2d4a]">Free way to try it</th>
+                    <td className="px-6 py-4 text-[#8b9bb4] leading-relaxed align-top">7-day free trial</td>
+                    <td className="px-6 py-4 leading-relaxed align-top border-l border-[#00c3ff]/25 bg-[#00c3ff]/[0.05]">Notice analyzer, <span className="text-[#00c3ff] font-bold">free with no account</span></td>
                   </tr>
                 </tbody>
               </table>
@@ -158,7 +158,7 @@ export default function VsGovTribe() {
             <div className="sm:hidden pointer-events-none absolute inset-y-0 right-0 w-12 rounded-r-2xl bg-gradient-to-l from-[#0b1120] to-transparent" aria-hidden="true"></div>
             </div>
             <Notice tone="soft" align="left" className="mt-4">
-              If you need deep market intel, GovTribe delivers — <span className="font-bold text-[#00c3ff]">HE Pursuit</span> answers whether to bid.
+              If you need deep market intel, GovTribe delivers. For a fast, free first read on whether to bid, start with <span className="font-bold text-[#00c3ff]">HE Pursuit</span>.
             </Notice>
           </FlyIn>
         </div>

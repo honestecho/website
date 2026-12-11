@@ -1,3 +1,11 @@
+# The pages.dev hosts serve a full copy of the site; keep them out of search indexes
+# so links and AI citations land on honestecho.com (Cloudflare Pages host placeholders).
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
+
 /*
   X-Frame-Options: DENY
   X-Content-Type-Options: nosniff

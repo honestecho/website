@@ -176,6 +176,23 @@ ${body}
   console.log(`  ✓  ${'sitemap.xml'.padEnd(30)}  →  ${routes.length} URLs`);
 }
 
+// Routes public/llms.txt leaves out on purpose: legal pages, the signup and waitlist
+// forms, and the two cheat sheets its "FAR 2.0 Cheat Sheets" line covers via part-19.
+const LLMS_SKIP = new Set([
+  '/terms', '/privacy', '/signup', '/team-waitlist',
+  '/far-overhaul/cheat-sheets/agency-adoption', '/far-overhaul/cheat-sheets/bid-checklist',
+]);
+
+// llms.txt is hand-written, so it drifted each time a page shipped. Warn for every
+// indexable route it never links. A warning, not a failure: the FAR tracker adds part
+// pages unattended, and a missing summary line must not block its deploy.
+function checkLlmsTxt() {
+  const text = readFileSync(resolve(rootDir, 'public/llms.txt'), 'utf-8');
+  const missing = routes.map(r => r.path).filter(p => !LLMS_SKIP.has(p) && !text.includes(`(${urlOf(p)})`));
+  for (const p of missing) console.warn(`  !  llms.txt has no line for ${urlOf(p)}`);
+  if (!missing.length) console.log(`  ✓  ${'llms.txt'.padEnd(30)}  →  links every indexable route`);
+}
+
 async function prerender() {
   // Spin up a Vite dev server in SSR middleware mode.
   // ssrLoadModule loads TypeScript source via Vite's transform pipeline —
@@ -298,6 +315,7 @@ async function prerender() {
     console.log(`  ✓  ${'404'.padEnd(30)}  →  ${resolve(distDir, '404.html').replace(rootDir + '\\', '')}`);
 
     writeSitemap();
+    checkLlmsTxt();
 
     console.log('\n✓ Pre-rendering complete\n');
   } finally {

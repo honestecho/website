@@ -11,3 +11,7 @@
 [2026-11-12 12:01] route=codex-review target=website feat/ot-fit-check 0642aac result=4-P2 (all fixed in 95c69c6)
 [2026-11-12 12:01] route=codex-delta target=website feat/ot-fit-check 95c69c6 result=clean
 [2026-11-18 11:20] route=codex-review target=far-part-15-page result=2-P2-found-both-fixed (0 P0, 0 P1; header-injection concern cleared)
+[2026-12-09 12:20] route=codex-review target=FarPartPage.tsx@272b42a result=0-blocking,1-minor(shared chrome, not in scope)
+[2026-12-09 13:05] route=codex-review target=Footer.tsx@5214770 result=0-blocking,1-minor(bogus part-N 404 also hides link; accepted)
+[2026-12-11 08:45] route=codex-review target=sell-scan-fixes@2b64c73+wrapper result=0-blocking,3-P2(claims,credit qualifier,indexnow comment) fixed a20196b; delta clean
+[2026-12-11 23:29] route=codex-review target=far-part-16-page result=r1 4-P0+5-P1+2-P2 all-fixed; r2 delta 11-resolved + 1-P1 headline fixed; DoD Rev1 claims verified from memo text locally

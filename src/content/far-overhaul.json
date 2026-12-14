@@ -1,6 +1,6 @@
 {
-  "verifiedOn": "2026-12-10",
-  "nextCheck": "2026-12-14",
+  "verifiedOn": "2026-12-14",
+  "nextCheck": "2026-12-21",
   "layers": {
     "modelText": {
       "parts": 51,
@@ -3784,6 +3784,15 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-14",
+      "entries": [
+        {
+          "text": "Weekly check: no changes. No new FAR proposed rule, final rule or correction, and no model text or agency deviation changes since December 10, 2026. DoD's DFARS deviation page could not be reached this week, so DFARS figures are as of the last check.",
+          "sourceUrl": "https://www.acquisition.gov/far-overhaul"
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "entries": [

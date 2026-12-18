@@ -1,5 +1,5 @@
 {
-  "verifiedOn": "2026-12-14",
+  "verifiedOn": "2026-12-18",
   "nextCheck": "2026-12-21",
   "layers": {
     "modelText": {
@@ -41,15 +41,37 @@
   },
   "thisWeek": [
     {
-      "date": "2026-12-10",
-      "title": "DoD request for information on modernizing DoD profit policy (Docket DARS-2026-0661)",
-      "whatChanged": "DoD's Defense Acquisition Regulations System published a request for information, \"Modernizing Department of Defense Profit Policy,\" in the Federal Register on December 10, 2026 (FR Doc. 2026-25087). DoD is seeking information to help modernize its profit and fee policies. The notice says DoD's structured profit guidelines are now carried out through the RFO DFARS 215.404-970 profit and 215.404-971 weighted guidelines method. It asks how DoD should meet the RFO FAR 15.404-9(d) requirement for a \"structured approach\" using commercial measures such as return on invested capital. It is a request for information, not a proposed rule. Comments due February 8, 2027.",
-      "meaning": "Our reading: nothing changes in your contracts now. DoD is signaling it may rework how its contracting officers set profit and fee on negotiated contracts. If you price DoD work on a cost basis, or supply DoD primes, this is a chance to say how profit should reflect your risk, investment and cash flow. Comments due February 8, 2027.",
+      "date": "2026-12-18",
+      "title": "FCC class deviations for FAR Parts 41 through 49 listed on the FAR Part Deviation Guide",
+      "whatChanged": "The FAR Part Deviation Guide lists a Federal Communications Commission (FCC) class deviation under each of FAR Parts 41, 42, 43, 44, 45, 46, 47, 48 and 49. This tracker first recorded them on December 18, 2026. The guide does not show a posting date or effective date for these entries; the guide page was last updated December 10, 2026. FCC was already listed under Parts 1, 3 to 19, 22 to 25 and 40.",
+      "meaning": "Our reading: if you sell to the FCC, expect its new solicitations to use the overhauled model text for utility services, contract administration, modifications, subcontracting, government property, quality assurance, transportation, value engineering and terminations. Check the FCC deviation memo on the guide for its effective date, and read each solicitation's clause list.",
       "parts": [
-        15
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
       ],
-      "appliesTo": "DoD",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/10/2026-25087/modernizing-department-of-defense-profit-policy"
+      "appliesTo": "Federal Communications Commission",
+      "sourceUrl": "https://www.acquisition.gov/far-overhaul/far-part-deviation-guide"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Treasury class deviations for FAR Parts 17, 24, 44 and 53 listed on the FAR Part Deviation Guide",
+      "whatChanged": "The FAR Part Deviation Guide lists a Department of the Treasury class deviation under each of FAR Parts 17, 24, 44 and 53. This tracker first recorded them on December 18, 2026. The guide does not show a posting date or effective date for these entries; the guide page was last updated December 10, 2026. Treasury was already listed under most other FAR parts.",
+      "meaning": "Our reading: Treasury now has deviations posted for these four parts as well, covering special contracting methods, privacy and FOIA, subcontracting, and forms. If you sell to Treasury, check its deviation memos on the guide for effective dates and read each solicitation's clause list.",
+      "parts": [
+        17,
+        24,
+        44,
+        53
+      ],
+      "appliesTo": "Department of the Treasury",
+      "sourceUrl": "https://www.acquisition.gov/far-overhaul/far-part-deviation-guide"
     }
   ],
   "impacts": [
@@ -3447,10 +3469,12 @@
         14,
         15,
         16,
+        17,
         18,
         19,
         22,
         23,
+        24,
         25,
         26,
         27,
@@ -3470,13 +3494,15 @@
         41,
         42,
         43,
+        44,
         45,
         46,
         47,
         48,
         49,
         50,
-        51
+        51,
+        53
       ]
     },
     {
@@ -3569,7 +3595,16 @@
         23,
         24,
         25,
-        40
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
       ]
     },
     {
@@ -3784,6 +3819,19 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-18",
+      "entries": [
+        {
+          "text": "Agency adoption updated from the FAR Part Deviation Guide: Federal Communications Commission deviations added for FAR Parts 41 to 49, and Department of the Treasury deviations added for FAR Parts 17, 24, 44 and 53. The guide shows no posting or effective dates for these entries. The agency count is unchanged at 40.",
+          "sourceUrl": "https://www.acquisition.gov/far-overhaul/far-part-deviation-guide"
+        },
+        {
+          "text": "No other changes: no new FAR proposed rule, final rule or correction since December 10, 2026, no model text updates, and DoD's DFARS deviation list is unchanged (last updated October 22, 2026).",
+          "sourceUrl": "https://www.acq.osd.mil/dpap/dars/dfars_far_overhaul_class_deviations.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "entries": [

@@ -1,6 +1,6 @@
 {
-  "verifiedOn": "2026-12-18",
-  "nextCheck": "2026-12-21",
+  "verifiedOn": "2026-12-21",
+  "nextCheck": "2026-12-28",
   "layers": {
     "modelText": {
       "parts": 51,
@@ -3819,6 +3819,15 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-21",
+      "entries": [
+        {
+          "text": "Weekly check: no changes. No new FAR proposed rule, final rule or correction in the Federal Register, no model text or agency deviation changes on the FAR Part Deviation Guide since December 18, 2026, and DoD's DFARS deviation list is unchanged (last updated October 22, 2026).",
+          "sourceUrl": "https://www.acquisition.gov/far-overhaul/far-part-deviation-guide"
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "entries": [

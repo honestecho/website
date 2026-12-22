@@ -1,5 +1,5 @@
 {
-  "verifiedOn": "2026-12-21",
+  "verifiedOn": "2026-12-22",
   "nextCheck": "2026-12-28",
   "layers": {
     "modelText": {
@@ -41,37 +41,13 @@
   },
   "thisWeek": [
     {
-      "date": "2026-12-18",
-      "title": "FCC class deviations for FAR Parts 41 through 49 listed on the FAR Part Deviation Guide",
-      "whatChanged": "The FAR Part Deviation Guide lists a Federal Communications Commission (FCC) class deviation under each of FAR Parts 41, 42, 43, 44, 45, 46, 47, 48 and 49. This tracker first recorded them on December 18, 2026. The guide does not show a posting date or effective date for these entries; the guide page was last updated December 10, 2026. FCC was already listed under Parts 1, 3 to 19, 22 to 25 and 40.",
-      "meaning": "Our reading: if you sell to the FCC, expect its new solicitations to use the overhauled model text for utility services, contract administration, modifications, subcontracting, government property, quality assurance, transportation, value engineering and terminations. Check the FCC deviation memo on the guide for its effective date, and read each solicitation's clause list.",
-      "parts": [
-        41,
-        42,
-        43,
-        44,
-        45,
-        46,
-        47,
-        48,
-        49
-      ],
-      "appliesTo": "Federal Communications Commission",
-      "sourceUrl": "https://www.acquisition.gov/far-overhaul/far-part-deviation-guide"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Treasury class deviations for FAR Parts 17, 24, 44 and 53 listed on the FAR Part Deviation Guide",
-      "whatChanged": "The FAR Part Deviation Guide lists a Department of the Treasury class deviation under each of FAR Parts 17, 24, 44 and 53. This tracker first recorded them on December 18, 2026. The guide does not show a posting date or effective date for these entries; the guide page was last updated December 10, 2026. Treasury was already listed under most other FAR parts.",
-      "meaning": "Our reading: Treasury now has deviations posted for these four parts as well, covering special contracting methods, privacy and FOIA, subcontracting, and forms. If you sell to Treasury, check its deviation memos on the guide for effective dates and read each solicitation's clause list.",
-      "parts": [
-        17,
-        24,
-        44,
-        53
-      ],
-      "appliesTo": "Department of the Treasury",
-      "sourceUrl": "https://www.acquisition.gov/far-overhaul/far-part-deviation-guide"
+      "date": "2026-12-22",
+      "title": "No new government actions this week",
+      "whatChanged": "We checked the Federal Register for FAR overhaul documents, the FAR Part Deviation Guide (model text dates and agency deviations for every part), the acquisition.gov FAR overhaul page, FAQs and \"You Said, We Did\", DoD's DFARS overhaul class deviation list, and White House and SBA Office of Advocacy releases. None shows a new action since the last email on December 21, 2026.",
+      "meaning": "Our reading: the prior status stands. All eight published FAR overhaul proposed rules have closed for comment, no final rule has been published, and four proposed rules, including Part 19, have no date announced.",
+      "parts": [],
+      "appliesTo": "All agencies",
+      "sourceUrl": "https://www.acquisition.gov/far-overhaul"
     }
   ],
   "impacts": [
@@ -3819,6 +3795,15 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-22",
+      "entries": [
+        {
+          "text": "Midweek check: no changes. No new FAR proposed rule, final rule or correction in the Federal Register since December 10, 2026, no model text or agency deviation changes on the FAR Part Deviation Guide, and DoD's DFARS deviation list is unchanged (last updated October 22, 2026). thisWeek now shows no new government actions; the December 18 FCC and Treasury entries went out in the December 21 email.",
+          "sourceUrl": "https://www.acquisition.gov/far-overhaul"
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "entries": [

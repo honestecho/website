@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import { ArrowDown, ArrowRight, ArrowUpRight, Building2, CheckCircle2, FileText, Gavel, Layers, ScrollText } from 'lucide-react';
+import FarInterviewInvite from '../components/FarInterviewInvite';
 import FarListSignup, { FarListBanner } from '../components/FarListSignup';
 import FlyIn from '../components/FlyIn';
 import RelatedGuides from '../components/RelatedGuides';
@@ -792,6 +793,7 @@ export default function FarOverhaulTracker() {
 
       <section className="py-8 pb-24 px-6">
         <div className="max-w-7xl mx-auto space-y-6">
+          <FarInterviewInvite placement="tracker" />
           <div className={`${card} p-8 md:p-10 flex flex-col md:flex-row md:items-center justify-between gap-6`}>
             <div>
               <h2 className="font-headline font-black text-white text-2xl md:text-3xl tracking-tight">Will a rewritten rule change your next bid?</h2>

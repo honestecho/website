@@ -2,6 +2,7 @@ import { useState, type ReactNode } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link, useParams } from 'react-router-dom';
 import { AlertTriangle, ArrowRight, ArrowUpRight, Building2, CheckCircle2, ChevronRight } from 'lucide-react';
+import FarInterviewInvite from '../components/FarInterviewInvite';
 import FarListSignup from '../components/FarListSignup';
 import RelatedGuides from '../components/RelatedGuides';
 import { BreadcrumbListSchema, FAQPageSchema, ldJson } from '../components/SchemaOrg';
@@ -379,6 +380,7 @@ function PartBody({ dd }: { dd: PartDeepDive }) {
       <section className="py-8 pb-24 px-6">
         <div className="max-w-7xl mx-auto space-y-6">
           <FarListSignup placement={`part-${dd.part}`} watch={{ agencies: [], parts: [dd.part] }} />
+          <FarInterviewInvite placement={`part-${dd.part}`} />
           {/* D-73: the Pursuit notice-analyzer offer is paused here until the scoring pipeline is healthy. */}
           <div className="flex justify-center">
             <Link to="/far-overhaul/" className="inline-flex items-center justify-center gap-2 px-7 py-4 bg-[#0b1120] border border-[#1e2d4a] text-white font-bold rounded-lg hover:bg-[#152033] hover:border-[#00c3ff]/40 transition-all font-headline">

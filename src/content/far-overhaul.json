@@ -1,5 +1,5 @@
 {
-  "verifiedOn": "2026-12-22",
+  "verifiedOn": "2026-12-23",
   "nextCheck": "2026-12-28",
   "layers": {
     "modelText": {
@@ -42,12 +42,14 @@
   "thisWeek": [
     {
       "date": "2026-12-22",
-      "title": "No new government actions this week",
-      "whatChanged": "We checked the Federal Register for FAR overhaul documents, the FAR Part Deviation Guide (model text dates and agency deviations for every part), the acquisition.gov FAR overhaul page, FAQs and \"You Said, We Did\", DoD's DFARS overhaul class deviation list, and White House and SBA Office of Advocacy releases. None shows a new action since the last email on December 21, 2026.",
-      "meaning": "Our reading: the prior status stands. All eight published FAR overhaul proposed rules have closed for comment, no final rule has been published, and four proposed rules, including Part 19, have no date announced.",
-      "parts": [],
-      "appliesTo": "All agencies",
-      "sourceUrl": "https://www.acquisition.gov/far-overhaul"
+      "title": "DoD class deviation 2026-O0028, Revision 2 (DFARS Part 212, FAR Part 12 overhaul)",
+      "whatChanged": "DoD's DFARS overhaul class deviation list, updated December 22, 2026, now shows Class Deviation 2026-O0028, Revision 2, for DFARS Part 212 (commercial products and commercial services), with a memo dated December 22, 2026. Revision 1 is no longer listed. The list shows no new effective date for Revision 2. The total of 48 DoD overhaul deviations is unchanged.",
+      "meaning": "Our reading: if you sell commercial products or services to DoD, the DFARS Part 212 rules that go with the overhauled FAR Part 12 have been revised again. Read the Revision 2 memo and check the clause lists in new DoD commercial solicitations. This is a deviation, not a final rule.",
+      "parts": [
+        12
+      ],
+      "appliesTo": "Department of Defense",
+      "sourceUrl": "https://www.acq.osd.mil/dpap/dars/dfars_far_overhaul_class_deviations.html"
     }
   ],
   "impacts": [
@@ -1450,7 +1452,7 @@
   "dfars": {
     "deviations": 48,
     "revised": 21,
-    "listUpdated": "2026-10-22",
+    "listUpdated": "2026-12-22",
     "effectiveDates": [
       "2026-02-01",
       "2026-02-17",
@@ -1542,11 +1544,11 @@
       },
       "12": {
         "deviation": "2026-O0028",
-        "revision": 1,
+        "revision": 2,
         "dfarsPart": 212,
         "effective": "2026-02-01",
-        "listed": "2026-10-22",
-        "url": "https://www.acq.osd.mil/dpap/dars/classdev/DFARS_RFO/Part-212/2026-O0028_Rev_1_TAB_A_Deviation_Memo.pdf"
+        "listed": "2026-12-22",
+        "url": "https://www.acq.osd.mil/dpap/dars/classdev/DFARS_RFO/Part-212/2026-O0028_Rev_2_TAB_A_Deviation_Memo.pdf"
       },
       "13": {
         "deviation": "2026-O0029",
@@ -3790,11 +3792,24 @@
     {
       "metric": "DoD DFARS RFO class deviations listed",
       "value": "48 (21 revised at least once)",
-      "date": "2026-10-22",
+      "date": "2026-12-22",
       "sourceUrl": "https://www.acq.osd.mil/dpap/dars/dfars_far_overhaul_class_deviations.html"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-23",
+      "entries": [
+        {
+          "text": "DoD's DFARS overhaul class deviation list (updated December 22, 2026) shows Class Deviation 2026-O0028, Revision 2, for DFARS Part 212, memo dated December 22, 2026. The Part 12 DFARS entry is updated. DoD deviation counts are unchanged at 48, with 21 revised at least once. Added to this week.",
+          "sourceUrl": "https://www.acq.osd.mil/dpap/dars/dfars_far_overhaul_class_deviations.html"
+        },
+        {
+          "text": "No other changes: no new FAR proposed rule, final rule or correction in the Federal Register since December 10, 2026, and no model text or agency deviation changes on the FAR Part Deviation Guide.",
+          "sourceUrl": "https://www.acquisition.gov/far-overhaul/far-part-deviation-guide"
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "entries": [

@@ -30,6 +30,8 @@ Honest Echo LLC is a woman-owned, veteran-owned small business based in Fairfax,
 - [FAR Part 15, Rewritten](https://honestecho.com/far-overhaul/part-15/): Contracting by negotiation under the FAR overhaul: the current FAR Part 15 and the model text side by side, the pricing citations that mean something different in each version, the new highest-technically-rated approach, and each agency's Part 15 adoption status.
 - [FAR Part 16, Rewritten](https://honestecho.com/far-overhaul/part-16/): Types of contracts under the FAR overhaul: the current FAR Part 16 and the model text side by side, the E.O. 14402 fixed-price default and the dollar thresholds above which cost-type, T&M and labor-hour work needs an agency-head justification, the section numbers that now mean something else, and DoD's Part 16 class deviation.
 - [FAR 2.0 Cheat Sheets](https://honestecho.com/far-overhaul/cheat-sheets/part-19/): Printable one-page sheets built from the weekly tracker data: Part 19 before and after, FAR overhaul adoption by agency, and a bid checklist of the biggest impacts.
+- [FAR 2.0 Adoption by Agency (Printable)](https://honestecho.com/far-overhaul/cheat-sheets/agency-adoption/): Which agencies have posted FAR overhaul class deviations, and for how many FAR parts, on one printable sheet.
+- [FAR 2.0 Bid Checklist (Printable)](https://honestecho.com/far-overhaul/cheat-sheets/bid-checklist/): The 10 biggest FAR overhaul impacts for contractors, each with what to do now, as a printable checklist.
 - [SAM.gov Recompete Tracking](https://honestecho.com/sam-gov-recompete-tracking/): Track expiring federal contracts in your NAICS lane and position for recompetes quarters before the RFP posts.
 
 ## Guides

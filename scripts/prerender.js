@@ -176,12 +176,8 @@ ${body}
   console.log(`  ✓  ${'sitemap.xml'.padEnd(30)}  →  ${routes.length} URLs`);
 }
 
-// Routes public/llms.txt leaves out on purpose: legal pages, the signup and waitlist
-// forms, and the two cheat sheets its "FAR 2.0 Cheat Sheets" line covers via part-19.
-const LLMS_SKIP = new Set([
-  '/terms', '/privacy', '/signup', '/team-waitlist',
-  '/far-overhaul/cheat-sheets/agency-adoption', '/far-overhaul/cheat-sheets/bid-checklist',
-]);
+// Routes public/llms.txt leaves out on purpose: legal pages and the signup and waitlist forms.
+const LLMS_SKIP = new Set(['/terms', '/privacy', '/signup', '/team-waitlist']);
 
 // llms.txt is hand-written, so it drifted each time a page shipped. Warn for every
 // indexable route it never links. A warning, not a failure: the FAR tracker adds part

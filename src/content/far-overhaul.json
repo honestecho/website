@@ -1,6 +1,6 @@
 {
-  "verifiedOn": "2026-12-23",
-  "nextCheck": "2026-12-28",
+  "verifiedOn": "2026-12-28",
+  "nextCheck": "2027-01-04",
   "layers": {
     "modelText": {
       "parts": 51,
@@ -9,7 +9,7 @@
       "sourceUrl": "https://www.acquisition.gov/far-overhaul/far-part-deviation-guide"
     },
     "agencyAdoption": {
-      "agencies": 40,
+      "agencies": 39,
       "note": "Agencies with class deviations posted",
       "sourceUrl": "https://www.acquisition.gov/far-overhaul/far-part-deviation-guide"
     },
@@ -3661,13 +3661,6 @@
       "parts": [
         15
       ]
-    },
-    {
-      "name": "Office of Management and Budget",
-      "short": "OMB",
-      "parts": [
-        16
-      ]
     }
   ],
   "upcoming": [
@@ -3797,6 +3790,19 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-28",
+      "entries": [
+        {
+          "text": "Agency adoption updated from the FAR Part Deviation Guide: the guide no longer lists the Office of Management and Budget, which this tracker had shown under Part 16. OMB is removed and the agency count is now 39.",
+          "sourceUrl": "https://www.acquisition.gov/far-overhaul/far-part-deviation-guide"
+        },
+        {
+          "text": "No other changes: no new FAR proposed rule, final rule or correction in the Federal Register since December 10, 2026, no model text updates on the FAR Part Deviation Guide, and DoD's DFARS deviation list is unchanged (last updated December 22, 2026; 48 deviations, 21 revised at least once).",
+          "sourceUrl": "https://www.acq.osd.mil/dpap/dars/dfars_far_overhaul_class_deviations.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "entries": [

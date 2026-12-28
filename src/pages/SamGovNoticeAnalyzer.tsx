@@ -297,7 +297,12 @@ export default function SamGovNoticeAnalyzer() {
         return;
       }
       if (!res.ok) {
-        setError("Something went wrong. Please try again.");
+        // The free tool has a daily capacity. When it is reached (or cannot be
+        // checked) the API answers 503 with the words to show; any other failure
+        // keeps the fixed line.
+        const serverSays = (body?.error === 'free_capacity_reached' || body?.error === 'free_tool_unavailable')
+          && typeof body?.message === 'string' && body.message;
+        setError(serverSays || "Something went wrong. Please try again.");
         setLoading(false);
         return;
       }

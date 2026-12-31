@@ -439,7 +439,7 @@ function noMatchReason(r: MatchResult): { heading: string; lead: string; body: s
   return {
     heading,
     lead: 'This check didn’t find a notice to recommend.',
-    body: `None of the notices we scored and think you’re eligible for came out high enough to recommend.${partial}`,
+    body: `None of the eligible notices this check returned scored high enough to recommend.${partial}`,
     offerUpload: false,
   };
 }

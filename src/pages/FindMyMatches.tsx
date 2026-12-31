@@ -770,7 +770,7 @@ export default function FindMyMatches() {
           </h1>
           <div className="max-w-3xl">
           <p className="text-[#a0b2c8] text-base leading-6 sm:text-lg sm:leading-7 font-body mb-7 md:mb-8">
-            Enter your company name or UEI. We’ll match your public SBA profile against open SAM.gov notices with at least a week left. You’ll see up to three worth pursuing, any that looks right and isn’t, and why.
+            Enter your company name or UEI. We’ll match your public SBA profile and past federal contracts against open SAM.gov notices with at least a week left. You’ll see up to three worth pursuing, any that looks right and isn’t, and why.
           </p>
 
           <form onSubmit={handleSearch} className="rounded-xl bg-[#0b1120] border border-[#1e2d4a] p-4 sm:p-5" noValidate>
@@ -1045,7 +1045,7 @@ export default function FindMyMatches() {
               {
                 Icon: Building2,
                 title: 'What we read',
-                body: 'Your public SBA Small Business Search profile: NAICS codes, certifications, and capabilities. Or the capability statement you upload, which we use only to build your profile.',
+                body: 'Your public SBA Small Business Search profile: NAICS codes, certifications, and capabilities. Your federal contracts from the last five years. Or the capability statement you upload, which we use only to build your profile.',
               },
               {
                 Icon: Search,

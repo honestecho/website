@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from 'react';
+import { flushSync } from 'react-dom';
 import type { FormEvent, ChangeEvent, ReactNode } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
@@ -65,7 +66,11 @@ interface MatchResult {
   };
   top: Match[];
   near_miss: (Match & { why_not: string[] }) | null;
-  counts: { strong: number; worth_a_look: number; capped: boolean };
+  // Absent on results saved before the evidence gate: without_evidence, evidence_keywords, past_contracts.
+  // past_contracts is null when they could not be read, or for an uploaded statement.
+  counts: { strong: number; worth_a_look: number; capped: boolean; without_evidence?: number };
+  evidence_keywords?: number;
+  past_contracts?: number | null;
   scanned: number | null;
   draft_token: string | null;
   matched_at?: string;
@@ -403,6 +408,40 @@ function countLine(r: MatchResult): string {
   return r.scanned ? `We checked ${r.scanned.toLocaleString('en-US')} open notices.` : 'We checked the open federal notices.';
 }
 
+// Why the list is empty. "Nothing fits you" is only true when there was something to judge fit by.
+function noMatchReason(r: MatchResult): { heading: string; lead: string; body: string; offerUpload: boolean } {
+  const heading = 'Nothing clears the bar right now';
+  if (r.evidence_keywords === 0 && !r.past_contracts) {
+    const upload = r.company.source === 'upload';
+    return {
+      heading: 'We need more to match on',
+      lead: upload ? 'We couldn’t tell enough about your work from that statement.' : 'We don’t have enough to judge fit for your company yet.',
+      body: upload
+        ? 'It didn’t give us keywords specific enough to match on, and a shared NAICS code isn’t enough for us to recommend a notice. Try a statement that names your services or products.'
+        : `Your SBA profile has no keywords specific enough to match on, and ${r.past_contracts === 0 ? 'we found no federal contracts of $10,000 or more in the last five years' : 'we couldn’t read your past federal contracts just now'}. A shared NAICS code isn’t enough for us to recommend a notice. Your capability statement can tell us more.`,
+      offerUpload: true,
+    };
+  }
+  if (r.counts.without_evidence) {
+    const ties = [
+      r.evidence_keywords ? 'has one of your specific keywords in its title' : '',
+      r.past_contracts ? 'falls under a specific service code you’ve held a federal contract in' : '',
+    ].filter(Boolean).join(' or ');
+    return {
+      heading,
+      lead: 'We don’t see a notice to recommend today.',
+      body: `Some notices you look eligible for scored well, but none we saw ${ties}. We check titles and service codes for this, not the full text, so we can miss a notice that describes your work another way.`,
+      offerUpload: false,
+    };
+  }
+  return {
+    heading,
+    lead: 'No open notice clears the bar for your company today.',
+    body: 'None of the open notices you look eligible for scored high enough for us to recommend it.',
+    offerUpload: false,
+  };
+}
+
 // A saved result (?m= link) says when it was matched: notices move daily.
 function matchedOnLine(r: MatchResult): string | null {
   if (!r.snapshot || !r.matched_at) return null;
@@ -579,8 +618,9 @@ export default function FindMyMatches() {
       }
       if (!current()) return;
       setResult(data);
-      if (to && data.top.length > 0) {
-        setEmailNote(data.emailed ? `We sent a copy to ${to}.`
+      if (to) {
+        setEmailNote(data.top.length === 0 ? 'We didn’t email you a copy, because there are no matches to send.'
+          : data.emailed ? `We sent a copy to ${to}.`
           : data.email_pending ? `We’re still sending your copy to ${to}. Your matches are below either way.`
           : 'We couldn’t email your copy just now. Your matches are below.');
       }
@@ -691,6 +731,13 @@ export default function FindMyMatches() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
+  // The upload field is only on the page while no result is showing.
+  function uploadInstead() {
+    flushSync(startOver);
+    uploadRef.current?.click();
+  }
+
+  const noMatch = result && result.top.length === 0 ? noMatchReason(result) : null;
   const busy = searching || !!matching;
   const steerToUpload = matchError && (matchError.status === 404 || matchError.status === 502);
 
@@ -698,15 +745,15 @@ export default function FindMyMatches() {
     <>
       <Helmet>
         <title>Find My Matches — Free Federal Opportunity Matches | Honest Echo</title>
-        <meta name="description" content="Name your company and see the open federal opportunities worth your pursuit time: three to pursue, one near-miss to skip, and why. Free, no account required." />
+        <meta name="description" content="Name your company and see the open federal opportunities worth your pursuit time: up to three to pursue, any near-miss to skip, and why. Free, no account required." />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://honestecho.com/tools/find-my-matches" />
         <meta property="og:title" content="Find My Matches — Free Federal Opportunity Matches | Honest Echo" />
-        <meta property="og:description" content="Name your company. See the three open federal opportunities worth pursuing, plus one that looks right and isn't — and why. Free, no account required." />
+        <meta property="og:description" content="Name your company. See up to three open federal opportunities worth pursuing, plus any that looks right and isn't — and why. Free, no account required." />
         <meta property="og:image" content="https://honestecho.com/og-image.jpg" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Find My Matches — Free Federal Opportunity Matches | Honest Echo" />
-        <meta name="twitter:description" content="Name your company. See the three open federal opportunities worth pursuing, plus one that looks right and isn't — and why." />
+        <meta name="twitter:description" content="Name your company. See up to three open federal opportunities worth pursuing, plus any that looks right and isn't — and why." />
         <meta name="twitter:image" content="https://honestecho.com/og-image.jpg" />
       </Helmet>
 
@@ -721,7 +768,7 @@ export default function FindMyMatches() {
           </h1>
           <div className="max-w-3xl">
           <p className="text-[#a0b2c8] text-base leading-6 sm:text-lg sm:leading-7 font-body mb-7 md:mb-8">
-            Enter your company name or UEI. We’ll match your public SBA profile against open SAM.gov notices with at least a week left. You’ll see the three worth pursuing, plus one that looks right and isn’t, and why.
+            Enter your company name or UEI. We’ll match your public SBA profile and past federal contracts against open SAM.gov notices with at least a week left. You’ll see up to three worth pursuing, any that looks right and isn’t, and why.
           </p>
 
           <form onSubmit={handleSearch} className="rounded-xl bg-[#0b1120] border border-[#1e2d4a] p-4 sm:p-5" noValidate>
@@ -887,7 +934,7 @@ export default function FindMyMatches() {
                         ? result.counts.strong >= result.top.length
                           ? `${result.top.length === 1 ? 'The one' : `The ${result.top.length}`} worth pursuing`
                           : `Your ${result.top.length === 1 ? 'best fit' : `${result.top.length} best fits`} right now`
-                        : 'Nothing clears the bar right now'}
+                        : noMatch?.heading}
                     </h2>
                     <p className="text-sm text-[#a0b2c8] font-body mt-1.5">{countLine(result)}</p>
                     {emailNote && (
@@ -925,10 +972,17 @@ export default function FindMyMatches() {
                       result.top.map((m, i) => <MatchCard key={m.notice_id} match={m} rank={i + 1} strong={i < result.counts.strong} />)
                     ) : (
                       <div className="rounded-xl bg-[#0b1120] border border-[#1e2d4a] p-5 sm:p-6">
-                        <p className="text-white font-body font-semibold">No open notice clears the bar for your company today.</p>
-                        <p className="text-sm text-[#a0b2c8] font-body mt-1.5 leading-relaxed">
-                          That’s a real answer, not a glitch: none of the open notices we checked is worth your proposal hours. Claim your profile and we’ll alert you when one is.
-                        </p>
+                        <p className="text-white font-body font-semibold">{noMatch?.lead}</p>
+                        <p className="text-sm text-[#a0b2c8] font-body mt-1.5 leading-relaxed">{noMatch?.body}</p>
+                        {noMatch?.offerUpload && (
+                          <button
+                            type="button"
+                            onClick={uploadInstead}
+                            className="inline-flex items-center gap-1.5 mt-4 px-4 py-1.5 border border-[#00c3ff]/60 text-[#00c3ff] text-sm font-bold rounded-lg hover:bg-[#00c3ff]/10 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00c3ff]"
+                          >
+                            <Upload className="w-4 h-4" /> Upload {result.company.source === 'upload' ? 'a different' : 'your capability'} statement
+                          </button>
+                        )}
                       </div>
                     )}
 
@@ -940,7 +994,7 @@ export default function FindMyMatches() {
                         <Target className="w-5 h-5 text-[#00c3ff] shrink-0 mt-0.5" strokeWidth={2} />
                         <div className="min-w-0">
                           <p className="font-headline font-bold text-white text-base">
-                            {result.top.length > 0 ? 'Keep these matches and score new SAM.gov notices as they post.' : 'Get the next one that clears the bar.'}
+                            {result.top.length > 0 ? 'Keep these matches and score new SAM.gov notices as they post.' : 'Score new SAM.gov notices against your profile as they post.'}
                           </p>
                           <p className="text-sm text-[#a0b2c8] font-body mt-1 leading-relaxed">
                             Your profile is already filled in from the {result.company.source === 'upload' ? 'capability statement' : 'SBA data'} {result.company.source === 'upload' ? 'you uploaded' : 'shown here'}. Create a free account; no card.
@@ -954,7 +1008,7 @@ export default function FindMyMatches() {
                 {/* The one conversion action, kept in reach while the results are read. */}
                 <div className="sticky bottom-0 z-30 -mx-4 sm:-mx-6 mt-6 border-t border-[#1e2d4a] bg-[#030B17]/95 px-4 sm:px-6 py-3 backdrop-blur">
                   <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
-                    <p className="hidden sm:block text-sm text-[#a0b2c8] font-body">Keep these matches and score new SAM.gov notices. Free account; no card.</p>
+                    <p className="hidden sm:block text-sm text-[#a0b2c8] font-body">{noMatch ? 'Score' : 'Keep these matches and score'} new SAM.gov notices. Free account; no card.</p>
                     <Link
                       to={SIGNUP_PATH}
                       onClick={() => {
@@ -989,7 +1043,7 @@ export default function FindMyMatches() {
               {
                 Icon: Building2,
                 title: 'What we read',
-                body: 'Your public SBA Small Business Search profile: NAICS codes, certifications, and capabilities. Or the capability statement you upload, which we use only to build your profile.',
+                body: 'Your public SBA Small Business Search profile: NAICS codes, certifications, and capabilities. Your federal contracts from the last five years. Or the capability statement you upload, which we use only to build your profile.',
               },
               {
                 Icon: Search,
@@ -999,7 +1053,7 @@ export default function FindMyMatches() {
               {
                 Icon: ShieldCheck,
                 title: 'What you get',
-                body: 'The three worth pursuing, one that looks right and isn’t, and the reasons for each. A first-pass screen, not an eligibility decision.',
+                body: 'Up to three worth pursuing, any that looks right and isn’t, and the reasons for each. A first-pass screen, not an eligibility decision.',
               },
             ] as const).map(({ Icon: CardIcon, title, body }) => (
               <div key={title} className="px-5 sm:px-6 py-5">

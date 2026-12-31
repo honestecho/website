@@ -12,7 +12,7 @@ Honest Echo LLC is a woman-owned, veteran-owned small business based in Fairfax,
 - [How Pursuit Works](https://honestecho.com/how-pursuit-works/): The five phases HE Pursuit uses to take a SAM.gov notice to a recorded Go or No-Go (Triage, Eligibility, Alignment, Viability and Decision), the question each one answers, and where a pursuit can stop.
 - [Open Government Construction Contracts for Bid](https://honestecho.com/government-contracts-for-bid/construction/): Live small-business set-aside construction notices (NAICS 236220) from SAM.gov, rebuilt daily, with due dates and a free fit check.
 - [Other Transaction Authority, Explained](https://honestecho.com/government-contracts-for-bid/other-transactions/): What other transactions (10 U.S.C. 4022, 2808a) and commercial solutions openings (10 U.S.C. 3458) are, when a consortium is involved, and the week's open OT and CSO notices from SAM.gov, checked by hand.
-- [Find My Matches](https://honestecho.com/tools/find-my-matches/): Enter your company name or UEI (or upload a capability statement) and see the open federal opportunities worth pursuing — three to pursue, one near-miss to skip, and why. Free, no account required.
+- [Find My Matches](https://honestecho.com/tools/find-my-matches/): Enter your company name or UEI (or upload a capability statement) and see the open federal opportunities worth pursuing — up to three to pursue, one near-miss to skip, and why. Free, no account required.
 
 ## Who It's For
 - [Small Business Owners](https://honestecho.com/for-small-business-owners/): Screen SAM.gov opportunities against your NAICS, certifications, and capacity; see whether to prime, sub, or pass — including set-aside (8(a), SDVOSB, WOSB, HUBZone) matches and notices primeable at your size.

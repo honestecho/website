@@ -410,7 +410,9 @@ function countLine(r: MatchResult): string {
 
 // Why the list is empty. "Nothing fits you" is only true when there was something to judge fit by.
 function noMatchReason(r: MatchResult): { heading: string; lead: string; body: string; offerUpload: boolean } {
-  const heading = 'Nothing clears the bar right now';
+  // Past tense throughout: a saved link shows an earlier check, not today's.
+  const heading = 'Nothing cleared the bar';
+  const partial = r.counts.capped ? ' There were more notices than one check covers, so we may have missed one.' : '';
   if (r.evidence_keywords === 0 && !r.past_contracts) {
     const upload = r.company.source === 'upload';
     return {
@@ -418,26 +420,26 @@ function noMatchReason(r: MatchResult): { heading: string; lead: string; body: s
       lead: upload ? 'We couldn’t tell enough about your work from that statement.' : 'We don’t have enough to judge fit for your company yet.',
       body: upload
         ? 'It didn’t give us keywords specific enough to match on, and a shared NAICS code isn’t enough for us to recommend a notice. Try a statement that names your services or products.'
-        : `Your SBA profile has no keywords specific enough to match on, and ${r.past_contracts === 0 ? 'we found no federal contracts of $10,000 or more in the last five years' : 'we couldn’t read your past federal contracts just now'}. A shared NAICS code isn’t enough for us to recommend a notice. Your capability statement can tell us more.`,
+        : `Your SBA profile has no keywords specific enough to match on, and ${r.past_contracts === 0 ? 'we found no federal contracts of $10,000 or more in the last five years' : 'we couldn’t read your past federal contracts'}. A shared NAICS code isn’t enough for us to recommend a notice. Your capability statement can tell us more.`,
       offerUpload: true,
     };
   }
   if (r.counts.without_evidence) {
     const ties = [
-      r.evidence_keywords ? 'has one of your specific keywords in its title' : '',
-      r.past_contracts ? 'falls under a specific service code you’ve held a federal contract in' : '',
+      r.evidence_keywords ? 'have one of your specific keywords in the title' : '',
+      r.past_contracts ? 'fall under a specific service code you’ve held a federal contract in' : '',
     ].filter(Boolean).join(' or ');
     return {
       heading,
-      lead: 'We don’t see a notice to recommend today.',
-      body: `Some notices you look eligible for scored well, but none we saw ${ties}. We check titles and service codes for this, not the full text, so we can miss a notice that describes your work another way.`,
+      lead: 'This check didn’t find a notice to recommend.',
+      body: `Some notices you look eligible for scored well, but those didn’t ${ties}. We check titles and service codes for this, not the full text, so we can miss a notice that describes your work another way.${partial}`,
       offerUpload: false,
     };
   }
   return {
     heading,
-    lead: 'No open notice clears the bar for your company today.',
-    body: 'None of the open notices you look eligible for scored high enough for us to recommend it.',
+    lead: 'This check didn’t find a notice to recommend.',
+    body: `None of the notices we scored and think you’re eligible for came out high enough to recommend.${partial}`,
     offerUpload: false,
   };
 }
@@ -768,7 +770,7 @@ export default function FindMyMatches() {
           </h1>
           <div className="max-w-3xl">
           <p className="text-[#a0b2c8] text-base leading-6 sm:text-lg sm:leading-7 font-body mb-7 md:mb-8">
-            Enter your company name or UEI. We’ll match your public SBA profile and past federal contracts against open SAM.gov notices with at least a week left. You’ll see up to three worth pursuing, any that looks right and isn’t, and why.
+            Enter your company name or UEI. We’ll match your public SBA profile against open SAM.gov notices with at least a week left. You’ll see up to three worth pursuing, any that looks right and isn’t, and why.
           </p>
 
           <form onSubmit={handleSearch} className="rounded-xl bg-[#0b1120] border border-[#1e2d4a] p-4 sm:p-5" noValidate>
@@ -1043,7 +1045,7 @@ export default function FindMyMatches() {
               {
                 Icon: Building2,
                 title: 'What we read',
-                body: 'Your public SBA Small Business Search profile: NAICS codes, certifications, and capabilities. Your federal contracts from the last five years. Or the capability statement you upload, which we use only to build your profile.',
+                body: 'Your public SBA Small Business Search profile: NAICS codes, certifications, and capabilities. Or the capability statement you upload, which we use only to build your profile.',
               },
               {
                 Icon: Search,

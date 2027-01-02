@@ -24,7 +24,7 @@ const sections: PrivacySection[] = [
     sub: [
       {
         label: 'Information you provide',
-        bullets: ['Account information (name, email)', 'Company profile details (NAICS, certifications, preferences)', 'Pursuit data (notes, evaluations, decisions)', 'Free-tool requests (the work email and company you enter when you ask us to email your matches)'],
+        bullets: ['Account information (name, email)', 'Company profile details (NAICS, certifications, preferences)', 'Pursuit data (notes, evaluations, decisions)', 'Free-tool requests (the work email and company you enter when you ask us to email your matches)', 'Email list signups (the email you enter for the FAR 2.0 Monday email or the Monday list of OT and CSO notices, and any agencies or FAR parts you picked)'],
       },
       {
         label: 'Information collected automatically',
@@ -62,7 +62,7 @@ const sections: PrivacySection[] = [
     Icon: Clock,
     title: 'Data Retention',
     lead: 'We retain your data while your account is active.',
-    body: 'If you delete your account, we will remove your personal data within a reasonable period, except where retention is required for legal or operational purposes. If you ask us to email your matches without an account, we keep a record of that request (your email, the company you looked up, and when) to prevent abuse and to answer replies. We do not add it to a mailing list. Email info@honestecho.com and we will delete it.',
+    body: 'If you delete your account, we will remove your personal data within a reasonable period, except where retention is required for legal or operational purposes. If you ask us to email your matches without an account, we keep a record of that request (your email, the company you looked up, and when) to prevent abuse and to answer replies. We do not add it to a mailing list. If you sign up for one of our Monday emails, we send it only after you confirm your address. With your signup we keep the dates you signed up, confirmed and unsubscribed, how you reached our site, the visitor ID our own analytics uses, and a hashed form of your IP address to prevent abuse. Every Monday email has an unsubscribe link, and it takes effect right away. After you unsubscribe we keep your address marked as unsubscribed until you ask us to delete it. To have any of this deleted, email support@honestecho.com.',
   },
   {
     Icon: SlidersHorizontal,
@@ -116,7 +116,7 @@ export default function Privacy() {
             Privacy Policy
           </h1>
           <p className="text-[#8b9bb4] text-base font-body">
-            Effective Date: November 10, 2026 &nbsp;·&nbsp; Honest Echo LLC operates HE Pursuit. This policy explains what data we collect, how we use it, and your options.
+            Effective Date: January 2, 2027 &nbsp;·&nbsp; Honest Echo LLC operates HE Pursuit. This policy explains what data we collect, how we use it, and your options.
           </p>
         </div>
       </section>

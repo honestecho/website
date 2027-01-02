@@ -1,0 +1,30 @@
+{
+  "sourceYear": "FY2024",
+  "postedFrom": "2023-10-01",
+  "postedTo": "2024-09-30",
+  "followUpDays": 730,
+  "analyzed": "2027-01-02",
+  "notices": 26815,
+  "linked": 6945,
+  "medianDays": 43,
+  "timing": [
+    { "days": 30, "linked": 2577 },
+    { "days": 60, "linked": 4202 },
+    { "days": 90, "linked": 4968 },
+    { "days": 180, "linked": 6095 },
+    { "days": 365, "linked": 6726 }
+  ],
+  "handCheck": { "sample": 60, "followOn": 27, "uncertain": 3, "caughtByRule": 20, "low": 32, "high": 58 },
+  "agencies": [
+    { "name": "Veterans Affairs", "notices": 5350, "linked": 1473, "medianDays": 28 },
+    { "name": "Army", "notices": 4334, "linked": 1206, "medianDays": 57 },
+    { "name": "Air Force", "notices": 3325, "linked": 812, "medianDays": 39 },
+    { "name": "Defense Logistics Agency", "notices": 3258, "linked": 786, "medianDays": 44 },
+    { "name": "Navy", "notices": 2506, "linked": 717, "medianDays": 63 },
+    { "name": "Health and Human Services", "notices": 1928, "linked": 693, "medianDays": 35 },
+    { "name": "Interior", "notices": 812, "linked": 354, "medianDays": 50 },
+    { "name": "Homeland Security", "notices": 763, "linked": 139, "medianDays": 64 },
+    { "name": "Commerce", "notices": 590, "linked": 113, "medianDays": 41 },
+    { "name": "Agriculture", "notices": 552, "linked": 157, "medianDays": 22 }
+  ]
+}

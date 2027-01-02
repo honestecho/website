@@ -41,6 +41,7 @@ const routes = [
   { path: '/resources',                               file: 'src/content/resources.ts',                  changefreq: 'monthly', priority: '0.8' },
   { path: '/how-pursuit-works',                       file: 'src/pages/HowPursuitWorks.tsx',             changefreq: 'monthly', priority: '0.8' },
   { path: '/sources-sought-worth-responding',         file: 'src/pages/SourcesSoughtGuide.tsx',          changefreq: 'monthly', priority: '0.8' },
+  { path: '/sources-sought-to-solicitation',          file: 'src/content/sources-sought-study.json',     changefreq: 'yearly',  priority: '0.9' },
   // lastmod follows the data file the weekly tracker job rewrites, not the page code.
   { path: '/far-overhaul',                            file: 'src/content/far-overhaul.json',             changefreq: 'weekly',  priority: '0.9' },
   { path: '/sam-gov-recompete-tracking',              file: 'src/pages/SamGovRecompeteTracking.tsx',     changefreq: 'monthly', priority: '0.8' },

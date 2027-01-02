@@ -19,6 +19,7 @@ import VsGovTribe from './pages/VsGovTribe';
 import SamGovAnalysis from './pages/SamGovAnalysis';
 import SamGovHiddenOpportunities from './pages/SamGovHiddenOpportunities';
 import SourcesSoughtGuide from './pages/SourcesSoughtGuide';
+import SourcesSoughtStudy from './pages/SourcesSoughtStudy';
 import FarOverhaulTracker from './pages/FarOverhaulTracker';
 import FarPartPage from './pages/FarPartPage';
 import FarCheatSheet from './pages/FarCheatSheet';
@@ -153,6 +154,8 @@ function App() {
           <Route path="/how-pursuit-works/" element={<HowPursuitWorks />} />
           <Route path="/sources-sought-worth-responding" element={<SourcesSoughtGuide />} />
           <Route path="/sources-sought-worth-responding/" element={<SourcesSoughtGuide />} />
+          <Route path="/sources-sought-to-solicitation" element={<SourcesSoughtStudy />} />
+          <Route path="/sources-sought-to-solicitation/" element={<SourcesSoughtStudy />} />
           <Route path="/far-overhaul" element={<FarOverhaulTracker />} />
           <Route path="/far-overhaul/" element={<FarOverhaulTracker />} />
           <Route path="/far-overhaul/cheat-sheets/:sheet" element={<FarCheatSheet />} />

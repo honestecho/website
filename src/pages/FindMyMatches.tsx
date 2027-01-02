@@ -67,9 +67,10 @@ interface MatchResult {
   top: Match[];
   near_miss: (Match & { why_not: string[] }) | null;
   // Absent on results saved before the evidence gate: without_evidence, evidence_keywords, past_contracts.
-  // past_contracts is null when they could not be read, or for an uploaded statement.
   counts: { strong: number; worth_a_look: number; capped: boolean; without_evidence?: number };
   evidence_keywords?: number;
+  // null: an upload (no contracts are looked up), the contracts could not be read, or they were read but
+  // the notices' service codes were not. So never say which one failed.
   past_contracts?: number | null;
   scanned: number | null;
   draft_token: string | null;

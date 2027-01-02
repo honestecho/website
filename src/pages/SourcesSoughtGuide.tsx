@@ -149,6 +149,19 @@ export default function SourcesSoughtGuide() {
                 <p className="text-[#a0b2c8] text-sm font-body leading-relaxed">{leadCard.body}</p>
               </div>
             </FlyIn>
+            <FlyIn delay="" className="lg:col-span-2">
+              <Link
+                to="/sources-sought-to-solicitation/"
+                className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-[#0b1120] border border-[#1e2d4a] rounded-2xl p-8 group hover:border-[#00c3ff]/40 transition-colors duration-500"
+              >
+                <span className="text-[#a0b2c8] text-base font-body leading-relaxed">
+                  <span className="text-white font-bold">At least 1 in 4 lead to a solicitation.</span> We followed 26,815 Sources Sought notices for two years to find out.
+                </span>
+                <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#00c3ff] font-body shrink-0 group-hover:text-white transition-colors">
+                  See the results by agency <ArrowRight className="w-4 h-4" />
+                </span>
+              </Link>
+            </FlyIn>
             {cards.map((card, i) => (
               <FlyIn key={card.title} delay={['', 'delay-150', 'delay-300', 'delay-[450ms]'][i % 4]} className={i === cards.length - 1 ? 'lg:col-span-2' : ''}>
               <div className="bg-[#0b1120] border border-[#1e2d4a] rounded-2xl p-8 relative overflow-hidden group hover:border-[#00c3ff]/40 hover:shadow-[0_0_40px_rgba(0,195,255,0.08)] transition-all duration-500 h-full">

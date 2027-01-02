@@ -22,6 +22,15 @@ export interface Resource {
 
 export const RESOURCES: Resource[] = [
   {
+    path: '/sources-sought-to-solicitation/',
+    title: 'How often does a Sources Sought become a solicitation?',
+    summary:
+      'We followed 26,815 SAM.gov Sources Sought notices for two years. At least 1 in 4 led to a solicitation, and half of those arrived within 43 days. Results by agency, with the method.',
+    kicker: 'Data study',
+    navLabel: 'Sources Sought Study',
+    published: '2027-01-02',
+  },
+  {
     path: '/far-overhaul/cheat-sheets/part-19/',
     title: 'FAR 2.0 cheat sheets: printable references',
     summary:

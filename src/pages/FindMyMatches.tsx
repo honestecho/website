@@ -420,7 +420,7 @@ function noMatchReason(r: MatchResult): { heading: string; lead: string; body: s
       lead: upload ? 'We couldn’t tell enough about your work from that statement.' : 'We don’t have enough to judge fit for your company yet.',
       body: upload
         ? 'It didn’t give us keywords specific enough to match on, and a shared NAICS code isn’t enough for us to recommend a notice. Try a statement that names your services or products.'
-        : `Your SBA profile has no keywords specific enough to match on, and ${r.past_contracts === 0 ? 'we found no federal contracts of $10,000 or more in the last five years' : 'we couldn’t read your past federal contracts'}. A shared NAICS code isn’t enough for us to recommend a notice. Your capability statement can tell us more.`,
+        : `Your SBA profile has no keywords specific enough to match on, and ${r.past_contracts === 0 ? 'we found no federal contracts of $10,000 or more in the last five years' : 'we couldn’t complete the comparison with your past federal contracts'}. A shared NAICS code isn’t enough for us to recommend a notice. Your capability statement can tell us more.`,
       offerUpload: true,
     };
   }

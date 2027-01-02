@@ -425,14 +425,11 @@ function noMatchReason(r: MatchResult): { heading: string; lead: string; body: s
     };
   }
   if (r.counts.without_evidence) {
-    const ties = [
-      r.evidence_keywords ? 'have one of your specific keywords in the title' : '',
-      r.past_contracts ? 'fall under a specific service code you’ve held a federal contract in' : '',
-    ].filter(Boolean).join(' or ');
+    const ties = [r.evidence_keywords ? 'keywords' : '', r.past_contracts ? 'past federal contracts' : ''].filter(Boolean).join(' or ');
     return {
       heading,
       lead: 'This check didn’t find a notice to recommend.',
-      body: `Some notices you look eligible for scored well, but those didn’t ${ties}. We check titles and service codes for this, not the full text, so we can miss a notice that describes your work another way.${partial}`,
+      body: `Some notices you look eligible for scored well, but we didn’t see a close enough match to your ${ties}. We check titles and service codes for this, not the full text, so we can miss a notice that describes your work another way.${partial}`,
       offerUpload: false,
     };
   }
